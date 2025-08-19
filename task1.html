@@ -1,0 +1,3147 @@
+<!--https://codepen.io/dudleystorey/pen/knqyK -->
+
+<!DOCTYPE html>
+<html>
+
+<head>
+   <!-- Meta tags -->
+   <meta charset="utf-8">
+   <meta http-equiv="X-UA-Compatible" content="IE=edge">
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <meta name="designer" content="Rob Dongas">
+   <!-- Required imported CSS files -->
+   <link rel="stylesheet" href="css/reset.css" />
+   <!-- Main CSS file -->
+   <link rel="stylesheet" href="css/styles.css" />
+   <link href="https://fonts.googleapis.com/css?family=Montserrat&display=swap" rel="stylesheet">
+   <style>
+   * {
+     box-sizing: border-box;
+   }
+
+   /* Create two equal columns that floats next to each other */
+   .column {
+     float: left;
+     width: 32%;
+     padding: 0px;
+     height: 250px;
+      /* Should be removed. Only for demonstration */
+   }
+
+   /* Clear floats after the columns */
+   .row:after {
+     content: "";
+     display: table;
+     clear: both;
+   }
+
+   /* Responsive layout - makes the two columns stack on top of each other instead of next to each other */
+   @media screen and (max-width: 600px) {
+     .column {
+       width: 100%;
+     }
+   }
+   </style>
+   <!-- Title -->
+   <title>Eden. G interaction design studio</title>
+</head>
+
+
+<body class="container" id="top">
+
+   <!-- Make your modifications below -->
+   <header>
+     <div class="header-container" style="background-color:#efefef;padding:20px;z-index:-1;">
+
+
+
+
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="-120 0 1003 170.16"><defs><style>.cls-1,.cls-2,.cls-3,.cls-4,.cls-5,.cls-6,.cls-7,.cls-8{isolation:isolate;}.cls-2,.cls-3,.cls-4{font-size:103px;fill:#acacad;}.cls-2,.cls-3,.cls-4,.cls-6,.cls-7,.cls-8
+  {font-family:Lato-Regular, Lato;}.cls-3{letter-spacing:-0.02em;}.cls-4{letter-spacing:-0.06em;}.cls-5{fill:#d6eef5;opacity:0.8;}.cls-6,.cls-7,.cls-8{font-size:32px;fill:#abacab;}.cls-7{letter-spacing:-0.01em;}.cls-8{letter-spacing:-0.03em;}.cls-9{fill:none;stroke:#ff3b3f;stroke-miterlimit:10;stroke-width:3px;}</style></defs><title>edengorton</title><g class="cls-1"><text class="cls-2" transform="translate(0 88.4)">EDEN GO</text><text class="cls-3" transform="translate(459.99 88.4)">R</text><text class="cls-4" transform="translate(522.1 88.4)">T</text><text class="cls-2" transform="translate(579.63 88.4)">ON</text></g><rect class="cls-5" x="267.31" y="67.59" width="500.75" height="58.23"/><g class="cls-1"><text class="cls-6" transform="translate(340.91 131.87)">i</text><text class="cls-7" transform="translate(348.59 131.87)">n</text><text class="cls-6" transform="translate(366.22 131.87)">t</text><text class="cls-6" transform="translate(377.61 131.87)">e</text><text class="cls-8" transform="translate(394.51 131.87)">r</text><text class="cls-6" transform="translate(405.9 131.87)">action design studio</text></g><polyline class="cls-9" points="685.72 109.32 698.13 109.32 698.13 137.28 685.72 137.28"/><polyline class="cls-9" points="336.09 107.42 322.65 107.42 322.65 135.37 336.09 135.37"/></svg>
+
+
+
+        <!--<strong><h1 style="font-size: 4.7em;padding:0;" id="pp">Eden Gorton</h1></strong> -->
+     </div>
+      <nav>
+         <input type="checkbox" id="toggle" checked>
+         <label for="toggle" class="nav-toggle">
+            <div class="nav-icon"></div>
+         </label>
+
+         <div class="topnav">
+  <a href="about.html">ABOUT</a>
+  <a href="task1.html">TASK 1</a>
+  <a href="task2.html">TASK 2</a>
+  <a href="task3.html">TASK 3</a>
+</div>
+
+      <!--   <div class="effect">
+         <ul>
+            <li>
+               <a href="about.html">About</a>
+            </li>
+            <li class="active">
+               <a href="task1.html">Task 1</a>
+            </li>
+            <li>
+               <a href="task2.html">Task 2</a>
+            </li>
+            <li>
+               <a href="task3.html">Task 3</a>
+            </li>
+         </ul>
+      </nav>
+      <div class="effect"> -->
+   </header>
+
+   <!-- Make your navigation modifications below -->
+   <!-- Replicate the heading structure for a 'table of contents' nav -->
+   <aside>
+      <div class="aside-container">
+         <h4>Jump To...</h4>
+         <ol>
+         </br>
+            <li><a href="#part1">Introduction</a></li>
+            <ol>
+               <li><a href="#part1-1">Problem Area</a></li>
+               <li><a href="#part1-2">Problem Scenario</a></li>
+            </ol>
+            <li><a href="#part2">Research</a></li>
+            <ol>
+               <li><a href="#part2-1">Methods</a></li>
+               <ol>
+                  <li><a href="#part2-1-1">Interviews</a></li>
+                  <li><a href="#part2-1-2">Journey mapping</a>
+                    <li><a href="#part2-1-3">Contextual</a>
+                      <li><a href="#part2-1-4">Archival Studies</a>
+                  </li>
+               </ol>
+            </ol>
+            <li><a href="#part3">Findings</a></li>
+            <ol>
+               <li><a href="#part3-1">Answering the questions</a></li>
+               <li><a href="#part3-2">Personas</a></li>
+
+            </ol>
+              <li><a href="#part4.1">Reframing</a></li>
+            <li><a href="#part4">Reflection</a></li>
+            <li><a href="#part5">Appendix</a></li>
+            <li><a href="#part6">References</a></li>
+         </ol>
+      </div>
+   </aside>
+
+   <main>
+      <article>
+
+         <!-- Make your content modifications below -->
+         <!-- Section for the top banner heading -->
+         <section class="title-container">
+            <h1 id="title">Task 1</h1>
+            <p>Completed by Eden Gorton | 10th September 2019</p>
+            <span class="separator"></span>
+         </section>
+
+         <!-- Body section with heading elements -->
+         <section class="content-container">
+            <h1 id="part1">Introduction</h1>
+
+
+          <p>  </br> The assignment brief: too seek out a problem of our choosing. We began
+            by researching personal health problems in Australia. We found a prevailing
+            pattern of mental health related problems and began investigating addiction.
+            In doing so, we found Australians are the world's most prolific gamblers, based
+            on per capita spending (Baidawi, 2018). The addiction of gambling is complex,
+            networked and open, though, as this report will explore: the solution space is
+            quite small without law reform.   </p>
+            <img id="bet"src="img/cas.png" alt="This is an image." style="width:50%;padding:0px;margin-right:30px;"/>
+
+
+<div class="carda card-a">
+                             <p><font size="+1"> This report will prove:</font></p>
+             <ul>
+                           <li>The problem isn’t ignored – but it isn’t effective enough to deter</li>
+                             <li>	Evolution of pub culture has led to normalisation of gambling. </li>
+                         <li>	Industries incentivise to stay – but not to play.  </li>
+                           <li>	Socioeconomic areas are being targeted. </li>
+                         <li>	And due to the lack of legal regulation, the conflict of
+                           interest amid industry regulation, it has been determined: there
+                            must be a push for self-regulation. </li>
+
+              </ul>
+            </div>
+
+
+
+
+</br>
+</br>
+</br>
+</br>
+<hr>
+</br>
+</br>
+</br>
+</br>
+
+
+
+
+
+ <div id="polina">
+
+
+  <p style="font-style: italic;"><strong>"Is there even a problem?" – Nicola</strong></p>
+  <p> Yes ... NSW today is the second highest gambling state in the
+    world for pokies, right after las Vegas. (Safi, 2014) Gambling
+    is a significant public health concern associated not only with
+    financial losses but also with health, employment, depression and
+    self-harm. (APS, 2019). Research within this report has found: 70%
+    of gambling machines are in low socioeconomic areas (Peatling, 2019),
+     where these pubs are earning 62x the average (Discussed within the
+     socioeconomic section).
+   </div>
+
+
+          <h2 id="part1-1">  <bold>Problem Area</bold></h2>
+
+
+
+</br>
+
+<p> Across NSW 3.4 million people have gambled in the last 12 months
+  (Responsible gambling, 2018). 132,000 of which were regular players.
+  With $7,617 spent per person, the government earnt a revenue of 208,608
+  million (Rintoul & Deblaquiere, 2019). Gambling is seen by the responsible
+  gambling federation as “fun”, being designed as a form of entertainment, and
+  for venues to gain added profit, on top of alcohol sales (Youtube, 2019)</p>
+
+</br><img id="float" src="img/jackpot.png" alt="This is an image." style="width:45%;height: 390px;margin-left:30px;"/>
+</br>
+</br>
+</br>
+</br>
+
+<div class="cardb card-b">
+<p style="font-style: italic;"><strong>"Do we even want to help them?" – Luka</strong></p>
+<p> “In 2016, Australians lost more money per person than any other developed country” and this
+ expenditure is increasing (Sebag-Montefiore, 2017). Problem gambling is a behavioural disorder
+ that can cause “social, relationship and financial diffulties” (APS, 2019).The gambling problem
+  occurs, when players cannot restrict spending. (APS, 2019). With reduced money, it can harm a lot
+  of aspects of an individual’s life with only 15% of the individuals with the problems, seek treatment. (APS, 2019).</p>
+
+</div>
+
+                  <br>
+                  <br>
+                  <br>
+                  <br>
+                  <br>
+                  <br>
+                  <br>
+                  <br>
+                  <br>
+                  <div id="fu">
+                  <h4> History </h4>
+                  <p>Gambling was first introduced into Australia by Aristocrat. In 1955 – the NSW government legalised gambling machines in hotels – allowing
+                  gambling to be taken place in places other then the casino. The first games did not have the bright lights – they were plain packaged,
+                  with jackpots being very small. </br>
+<img src="img/history.png" alt="This is an image." style="width:100%;margin-left:0px;"/>
+</br>
+                  In 1980 – the game updated – providing more ways to win the game. The problem really began in 1997 –
+                  when pokies were legalised for hotels and local pubs, changing the NSW pub culture to what it is today.
+                   ("The History of Pokies in Australia", n.d.)</p>
+</div>
+
+                   </br>
+</br>
+
+</br>
+</br>
+  <img src="img/info.png" alt="This is an image." style="width:100%;padding:10px;margin-left:0px;padding-top:10px;"/>
+
+</ul>
+</br>
+</br>
+</br>
+</br>
+<hr>
+</br>
+</br>
+</br>
+</br>
+
+<h2 id="part1-2">Problem Scenario</h2>
+<img id="float-right" src="img/arcade.png" alt="This is an image." style="width:45%;padding-bottom:0px;height: 970px;margin-left:30px;"/>
+
+    <h4> the objective </h4>
+<p><font size="+1"> <strong>How gambling is enabded in NSW pubs</strong></font></p>
+    <p> By initialising our research with gambling addictions,
+      we explored how the context and the game itself enabled
+      the addiction. We began by <a href="img/mind.jpg" download>mind mapping</a>
+problem areas,
+      personal health was an area with a unanimous vote. We came
+      up with two main concepts: stopping revenge porn, or stopping
+      problem gambling. We focused on gambling, as peers preferred this area,
+      and we knew more about it. </p>
+
+       <img src="img/mind.jpg" alt="This is an image." style="width:40%;margin-left:30px;"/>
+
+       <p>Through research we found that the environment and content itself may
+         set up to enable the addiction, with our problem area being gambling
+         addictions, we converged into 3 core areas of how the addiction is enabled.  </p>
+
+</br>
+<p>To summarise the 3 core areas,
+  a quote from Charles livinging, a senior lecturer in the School of Public
+  health at Melbourne Monash University, explains:</p>
+
+                  <div class="card card-5"> <blockquote> "we have pokies machines on
+                    almost every street corner, they are really good at getting people hooked:
+                    Each (bet) provides a dopamine release, similar to a drug like cocaine, in
+                    your brain, They target people who are often under stress, offer a euphoric sensation,
+                     then take all their money off them.". (Sebag-Montefiore, 2017) </blockquote>
+</div>
+</br>
+
+
+
+                <p> This highlights 3 main areas of research, </p>
+
+                  <div class="row">
+  <div class="column">
+    <div class="card card-5">
+    <h2 id="his">The Venues</h2>
+    <p>"On every street corner"</p>
+  </div>
+    </div>
+
+  <div class="column">
+    <div class="card card-5">
+    <h2 id="his">The device</h2>
+    <p>"Providing the release"</p>
+      </div>
+  </div>
+  <div class="column">
+    <div class="card card-5">
+    <h2 id="his">Mental health</h2>
+    <p>"Targeting vunerable people"</p>
+      </div>
+  </div>
+</div>
+</div>
+</body>
+</html>
+</br>
+</br>
+</br>
+</br>
+</br>
+</br>
+</br>
+
+
+<img id="float-right" src="img/stake.png" alt="This is an image." style="width:50%;margin-left:30px;"/>
+
+          <p>Through group discussion we implemented the stakeholder map, identifying direct,
+             indirect, and key stakeholders in our problem area. In order to go against conventional
+             problem solving, it is imperative to consider all problems from all stakeholders, and
+             provide a solution, that’s meets everyone’s needs. Gambling is a networked problem as
+             it has multiple stakeholders, and all have effects on one another, specifically networked
+             in the sense of the environment and industry itself, which will be explored through this
+             report.  Individually we diverged, converging into same problem. Broadening our scope and
+             stopping us from overlapping our data. We identified, our key stakeholder to be our user,
+              direct to be the venue and indirect phycologist studying addiction. </p>
+      </br>
+
+
+</br>
+</br>
+
+
+      <img id="float" src="img/pub.png" alt="This is an image." style="width:30%;margin-right:30px;"/>
+
+<p> We decided on directing our attention to pubs, as the Australian gambling landscape
+  holds value to pub culture, and through casual discussions with future interviewee’s
+   it has been identified a problem context, for problem gamblers. We found, from research,
+    that NSW isn’t normal compared to the rest of the world, due to the use of pokies in
+    local bars and clubs. And increased problematic gambling is contributed by increased access.
+     (Sebag-Montefiore, 2017). Casinos were described as being “one time off things”, and
+     “known for gambling”, further more are regulated under different laws. Likewise, as
+     a group we had decided that, targeting a casino, would be too much. </p>
+
+   </br>
+   </br></br>
+   </br>
+ </br>
+ </br>
+</br>
+</br>
+            <figure class="image-container">
+               <!-- Link your own images from the img folder or somewhere online -->
+               <img src="img/map.png" alt="This is an image." />
+               <figcaption>Key - Direct - Indirect.</figcaption>
+            </figure>
+</br>
+</br>
+</br>
+</br>
+</br>
+</br>
+        <h4> Which leads to: the existing solutions </h4>    <p>
+Currently in NSW –  to reduce the ability of venues enabling gambling addictions,
+there are governmental regulations on layout, marketing, and display of the governmental
+campaigns such as ‘think about the odd’. These regulations are within: Gaming Machine
+act 2001 and Unlawful gambling act 19998. All venue employees must have their RCG
+(responsible conduct of gambling). Externally - NGO’s such as Menzies, gambling help
+online and reach out all providing gambling treatment. There is seen to be a lack of
+ self-regulation when it comes to gambling addictions, but a need for self-regulation
+ as the identification of the problem creates conflict, likewise a conflict of interest
+  within the venue environment itself, all of which is discussed further in this report (Findings).
+</p>
+         </section>
+       </ul>
+       </br>
+       </br>
+       </br>
+       </br>
+       <hr>
+       </br>
+       </br>
+       </br>
+       </br>
+         <section class="content-container">
+           <figure class="image-container">
+              <!-- Link your own images from the img folder or somewhere online -->
+              <img src="img/fb.png" alt="This is an image." />
+              <figcaption>Key - Direct - Indirect.</figcaption>
+           </figure>
+            <h1 id="part2">The Venue</h1>
+            <h2>Introduction</h1>
+        <div class="card card-5"> <blockquote> ”NSW is not normal. WA has no poker machines in pubs or hotels, and neither does most of the rest of the world”. – Kate Da costa. NSW Campaigner of the Alliance for gambling reform. </blockquote> </div>
+              </br>
+</br>
+</br>
+</br>
+</br>
+<img id="float-right" src="img/jj.png" alt="This is an image." style="width:45%;margin-left:40px;"/>
+
+<p>As a group we believed this to be a chosen area, as contextual experience was
+  seen through secondary research to be a large factor in our users. It was found
+  that “gamblers attach greatest important to the platform on which they gamble”
+  (Victorian Responsible Gambling Foundation, 2015). Venues have the ability to
+  “increase losses for poker machine players” ("Impact of Environment on Pokies
+   Behaviour", n.d.), as well as providing “incentive” to do so (Australian
+   Institute of Family Studies, 2019).  </p>
+
+</br>
+
+<p> This report will explore non-negotiable areas within the solution space, looking at three core concepts of regulation: governmental,
+  industry and self. With three corresponding core stakeholders – the users (
+  Self-regulation), the government (governmental regulation) and the venues (industry regulation).  </p>
+
+</br>
+</br>
+<h2> The research plan </h2>
+<div class="card card-5">
+<p>The research ovjective for this report was:
+  how the industry environment enables/or/addressed gambling addicitons in pubs.</p>
+</div>
+<p>The questions needing to be answered were:</p>
+<div class="card card-5">
+<blockquote>  <li>Governmental regulation – nonnegotiable</li>
+<ol>
+  <li>What preventative measures are put in place by the venues  in order to discourage gambling addiction.</li>
+  <li>Are they enough?</li>
+     <li>How is gambling addictions dealt with in comparison to other person health problems in venues.</li>
+  </ol>
+</blockquote>
+
+</div>
+<div class="card card-5">
+<blockquote> <li> Industry regulation - nonnegotiable </li>
+  <ol>
+  <li>Do the staff/ management create polices to encourage behaviour?</li>
+
+     <li>What are these policies</li>
+     <li>What is responsible gambling? </li>
+  </ol>
+</blockquote>
+
+</div>
+<div class="card card-5">
+<blockquote>  <li>Self-regulation - negotiable</li>
+<ol>
+  <li>How environmental factors encourage gambling within users</li>
+
+     <li>What environmental factors ecourage gambling</li>
+     <li>Whether or not a user is more likely to gamble due to socioeconomic or sociocultural</li>
+  </ol>
+</blockquote>
+</div>
+
+</br>
+</br>
+</br>
+<br>
+</br>
+</br>
+</br>
+</br>
+<hr>
+</br>
+</br>
+</br>
+</br>
+
+            <h2 id="part2-1">Methods</h2>
+            <img id="float" src="img/meth.png" alt="This is an image." style="width:50%;margin-right:30px;"/>
+
+            <p>To answer these questions - a selection of methods were choosen. Description of the method: aim, method, recruitment
+              and data collection will be discussed - likewise key results and findings.
+               These finidngs will assist in answering the questions in the next section</p>
+
+
+
+             </br>
+             </br>
+             </br>
+
+
+            <div id="pattern" class="pattern">
+              <div class="col-group">
+
+                 <div id="bolina">
+
+                  <h3>Journey Mapping</h3>
+                  <p>User journey mapping assisted in
+                    “understanding the complexity of the experience”
+                    (Tomitsch, Wrigley & Borthwick, 2018). The aim was to identify
+                    specific pain points were casual gamblers and problematic
+                    gamblers differentiated. All data was correlated and the data
+                    was visualised on a journey map.  </p>
+                </div>
+                <div id="bolina">
+                 <h3>Archival Studies</h3>
+                 <p>Archival studies is the correlation of raw data
+                    to find similarities, a type of quantitative research. This method
+                    was aimed to a specific line on inqury – socioeconomic factors,
+                    suggested by Nicola (Government employee).  Findings were visualised
+                    into an infographic </p>
+               </div>
+              </div>
+            </div>
+            <!--End Pattern HTML-->
+
+
+
+            <div id="pattern" class="pattern">
+              <div class="col-group">
+                 <div id="bolina">
+
+                  <h3>Contextual Analysis</h3>
+                  <p>	Contextual observations – imperative to understanding how people
+                    acted – by “studying their behaviour within the environment itself.” –
+                    (Tomitsch, Wrigley & Borthwick, 2018). The added methods within this
+                    method was: context mapping and contextual inquire  </p>
+                </div>
+                <div id="bolina">
+                 <h3>Interviews</h3>
+                 <p>Interviews were used to gain information on stakeholders. It was
+                   imperative that “with great questions – come great answers”.
+                   (Tomitsch, Wrigley & Borthwick, 2018) Interviews were both strucutured
+                   and contextual, with an emphasis on casual. All interviewees were
+                   categorised into: regulators, observers and users.</p>
+               </div>
+
+
+              </div>
+            </div>
+            <!--End Pattern HTML-->
+
+</br>
+</br>
+</br>
+</br>
+</br>
+
+<h4> Data visualisation methods: </h4>
+
+<div id="pattern" class="pattern">
+  <div class="col-group">
+     <div id="bolina">
+      <h3>Infographics</h3>
+      <p>Infographics were used to display large quantities of information
+         in a visual way. Conducted for User journey, archival and interviews. </p>
+    </div>
+     <div id="bolina">
+
+      <h3>Sketching</h3>
+      <p>Sketching was used to replace photography within
+        observations, they were overlayed on photos of empty
+        rooms.
+ </p>
+    </div>
+
+  </div>
+</div>
+
+</br>
+</br>
+</br>
+</br>
+</br>
+</br>
+<hr>
+</br>
+</br>
+</br>
+</br>
+
+            <h2 id="part2-1-1">Interviews</h2>
+
+<div class="card card-5">
+             <blockquote>The aim: The aim of this study was to gain
+              deeper understanding into the research questions, specifically the
+              opinions of stakeholders into the venues incentives and factors they
+              believed that venues do to contribute to negative gambling behaviour.   </blockquote></div>
+            </br>
+            </br>
+            </br>
+<h4> Method</h4>
+
+            <p>Interviews were conducted sporadically throughout the research process,
+              in order to conduct ‘stages’ (appendix). </p>
+
+ <p>Interviews were vaguely following the Constructivist Grounded Theory approach
+   (Miles and Huberman, 1994). By creating the interviews to be casual – the lack of
+    formality increased honesty. Honestly was imperative as most of the research questions
+    needing to be answered required a high level of honesty. </p>
+
+<p>Interviews were a mix of contextual and general, split into categories of users.
+  Questions were based of the categories (user, observer, regulated), though universal
+  questions were asked.</p>
+</br>
+
+<h4> Sample and recruitment strategy </h4>
+                        <p> In order to appropriately tackle the venue environment,
+                          a selection of participants was sampled. All categorised
+                          into observers, regulators and users. Categorisation
+                          occurred as all stakeholders had a different perceptive
+                          within the environment, and in order to gain in depth research,
+                           multiple viewpoints had to be investigated. Finding gambling
+                           ‘addicts’ was difficult- as was against my RCG to interview
+                           any gambler at my own pub. Attendants were reluctant to speak
+                            against their work, and venue owners and ex government
+                             employees had limitations to what they could say.  </p>
+
+                             <div class="arow">
+                               <div class="acolumn">
+                                 <img src="img/b.jpg" style="width:100%">
+                                 <img src="img/c.jpg" style="width:100%">
+                                 <img src="img/a.jpg" style="width:100%">
+
+                               </div>
+                               <div class="acolumn">
+                                 <img src="img/gor.jpg" style="width:100%">
+                                 <img src="img/luk.jpg" style="width:100%">
+                                 <img src="img/la.jpg" style="width:100%">
+
+                               </div>
+                               <div class="acolumn">
+                                 <img src="img/jac.jpg" style="width:100%">
+                                 <img src="img/cla.jpg" style="width:100%">
+                                 <img src="img/ri.jpg" style="width:100%">
+
+
+
+                               </div>
+                               <div class="acolumn">
+                                 <img src="img/d.jpg" style="width:100%">
+                                 <img src="img/dav.jpg" style="width:100%">
+                                 <img src="img/ali.jpg" style="width:100%">
+
+                               </div>
+                             </div>
+
+
+
+
+ <div class="card card-5"><blockquote>  <li>Regulators – referred to individuals who were in charge of laws, owned the venues or studied the impact. </li>
+                               <ol>
+                             <li> Jackie – 38 – Owner of West Ryde hotel</li>
+                             <li>Georgia - Studied the phycology of gambling, works at DHS (disability health services).</li>
+                             <li> Nicola - Current small business lawyer, former department of industry employee. </li>
+                             </ol>
+                             </blockquote>
+                             </div>
+
+
+<div class="card card-5"><blockquote>  <li>Observers – referred to individuals who work directly within the context itself, including EGM attendants and security guards. </li>
+  <ol>
+<li>Luka – Pokie attendant </li>
+<li>Jordan – Pokie attendant </li>
+<li>Clarrisa – Pokie attendant </li>
+<li>Ali – security guard, former star casinos gambling attendant. </li>
+
+</ol>
+</blockquote>
+</div>
+
+<div class="card card-5"><blockquote>  <li>Users – refered to both casual and addicted gamblers</li>
+  <ol>
+<li>Tim – casual gambler.</li>
+<li>ANON – former ‘problem’ gambler.</li>
+<li>Riana – current ‘addicted’ gambler. </li>
+
+</ol>
+</blockquote>
+</div>
+
+
+<div class="card card-5"><blockquote>  <li>Inquiries – not within the categories - 4 small interviews about a specific area.</li>
+  <ol>
+<li>Carla – EGM attendant</li>
+<li> David – pub culture</li>
+<li> Adrian – Head chief</li>
+<li>	Kate de costa – nsw campaign for law reform</li>
+
+
+
+</ol>
+</blockquote>
+</div>
+
+</br>
+</br>
+</br>
+</br>
+<h4> Data collection </h4>
+<p>12 interviews were conducted, averaging around 30-40 mins. Audio transcriptions were typed by hand.
+  Then categorised into statement cards statements, then an affinity diagram, then visualised into info graphs.  </p>
+</br>
+</br>
+<section>
+   <h4> Key findings </h4>
+</br>
+</br>
+
+<img src="img/reg.png" alt="This is an image." style="width:100%;"/>
+</br>
+<img src="img/obs.png" alt="This is an image." style="width:100%;"/>
+</br>
+<img src="img/user.png" alt="This is an image." style="width:100%;"/>
+</br>
+
+
+</br>
+</br>
+<hr>
+</br>
+</br>
+
+            <h3 id="part2-1-2">User Journey Maps </h3>
+            <div class="card card-5"> <blockquote>The aim of this study was to gain deeper understanding into how the users of the machines
+            got from a to b (their process).  Through investigating process, strategies in order to intervene in this process can be
+             investigated. User journey mapping allowed for an overview of the complexity. </blockquote></div>
+           </br>
+           </br>
+           </br>
+         </br>
+
+
+
+              <img id="float" src="img/gg.png" alt="This is an image." style="width:50%;margin-right:30px;"/>
+
+            <h4> Approach </h4>
+
+          <p>During the interview with the users, all were asked to draw a diagram of an average night
+             out gambling. Using the diagrams, common insights were correlated and mapped out on a journey map.  </p>
+<img id="float-right" src="img/ip.png" alt="This is an image." style="width:45%;margin-right:0px;"/>
+
+<h4> Sample and recruitment strategy </h4>
+                <p>All interviewees were asked whether or not they have gambled (casually or problematic),
+                  out of the 10 individuals interviewed for this report, only 3 casually gambled (Clarissa, Tim,
+                   Georgia) and 2 had problematic tendencies (ANON and Riana). It was unintentionally, that all
+                   individuals who casually gambled, smoked.  </p>
+
+                  <h4> Data collection </h4>
+
+                  <p> Data was collected after their interviews - in the form of a diagram, detailing every step of the night.
+                    Some diagrams had more detail than others. Due to the lack of large quantities of individuals willing to
+                    conduct this method, only 5 people were investigated, reducing the reliability, though all data did correlate,
+                     providing enough evidence to create universal steps in the journey.    </p>
+
+  <img src="img/smoke.png" alt="This is an image."style="width:85%;"/>
+</br>
+</br>
+</br>
+  <img src="img/problem.png" alt="This is an image."style="width:85%;"/>
+
+  <h4> Themes and key insights </h4>
+
+<div class="card card-5">
+<ol>Proximity
+</br>
+    <ul>Casual gamblers didn’t have a choosen pub – they made no refrence to the pub. Where as problematic gamblers had specific pubs</li>
+  </ol>
+</div>
+<div class="card card-5">
+<ol>  Misguided notions of luck:
+  </br>
+<ul>Former problem gambler wrote he lost (anon) and that’s why he left – current problem gambler wrote they won the jackpot (Riana).
+</ol>
+</div>
+<div class="card card-5">
+<ol>Fun and proximity
+</br>
+    <ul>Casual gamblers went for a night out (Georgia). Whereas problematic gamblers broke their normal routine (Anon) – less planning was involved.</ul>
+        </ol>
+      </div>
+
+      <div class="card card-5">
+      <ol>Incentives
+      </br>
+          <ul>Casual gamblers were forced to play due to smoking (Clarissa)– they did not like having to go in the room. Whereas problem gamblers went into the room on their own accord and enjoyed doing so – only leaving due to getting more drinks and food. (Anon)
+          </ul>
+
+
+        </ol>
+
+        </div>
+
+        <div class="card card-5">
+        <ol>Restoration
+        </br>
+            <ul>Individuals who casually gambled didn’t leave the room until they were asked to leave (Georgia) or their friends left (Clarissa)– problematic gamblers left the room on multiple occasions, but only left home if they had lost money (Anon) or realised the time (Riana)
+</ul>
+            </ol>
+
+          </div>
+
+            <div class="card card-5">
+          <ol>Culture
+          </br>
+              <ul>Both casual and problematic gamblers had an interconnection with alcohol and smoking within the pub.</ul></ol></div>
+
+  <div class="card card-5">
+                <ol>Stress
+                </br>
+                    <ul>Casual gamblers stayed true to their intent of going to the pub. Whereas problem gamblers used the intent of gambling as an excuse (Riana).</ul>
+<ul>Both problematic gamblers broke their routine, due to being bored or stressed, either when they woke up (Riana) or after finishing work (ANON)
+ </ul>
+  </ol>
+</div>
+
+  <div class="card card-5">
+                  <ol>Sociability:
+                  </br>
+                      <ul>Both casual and problematic gamblers mentioned a level of sociability, causal gamblers mentioned they would go to the pub with friends (Georgia), problematic gamblers mentioned they would gamble with someone (Riana)
+</ul>  </ol>
+</div>
+
+</br>
+</br>
+</br>
+</br>
+</br>
+<h4>Discussion:</h4>
+<p>The data showed that there was both similarities and differences in problem gamblers vs casual gamblers. A core concept of casual gamblers was the unwillingness to go into the room, they didn’t believe gambling was fun, and believed they were ‘forced to play’. Where as problematic gamblers enjoyed gambling, and manipulated the ‘hangout’ to gamble. It is evident through the diagrams of problematic gamblers – that stress and boredom is the key trigger for problem gamblers to want to gamble. Creating a solution space for early intervention. </p>
+
+
+</br>
+</br>
+</br></br>
+</br>
+</br>
+
+</br>
+</br>
+<hr>
+</br>
+</br>
+
+               <h3 id="part2-1-3">Contextual obervations</h3>
+
+               <div class="card card-5"> <blockquote>The aim of this study was to gain deeper understanding
+                 into the context of the gambling environment and how people act within the environment.
+                  To determine what incentive methods are used and how individuals respond to them.  </blockquote></div>
+              </br>
+              </br>
+              </br>
+             </br>
+
+
+
+                 <img id="float" src="img/pp.png" alt="This is an image." style="width:50%;margin-right:30px;"/>
+
+               <h4> Approach </h4>
+
+             <p>Four contextual observations were conducted on the exact same days at the exact same time over 2 weeks
+               – this was a need to find consistency in data, and practicality with time. The observations
+               were around 15-20 mins. I sat in one spot observing the room. Using mapping, observations, s
+               ketching and inquires to further explore context.
+Mapping was used to track individuals and how they interact and move around the space. This was done
+by drawings a diagram of the layout, and tracking movement.
+Observations were noted underneath the mapping, key insights were written, anything and everything
+that occurred within the room. Method ethics and the limitations of this method is discussed in the appendix.
+  </p>
+</br>
+</br>
+</br>
+</br>
+</br>
+</br>
+</br>
+
+             <h4> Sample and recruitment strategy </h4>
+                   <p>Two days were chosen, and 2 times were chosen. First day was 4pm Tuesday, this was to determine
+                     whether or not individuals were within the pokies on a work night,
+                     and weather the behaviour was different because of it. And 10pm Friday,
+                      as it was a busier night. The contextual observations were separated by a week,
+                      to gain reliability with data.  </p>
+
+                    </br>
+                    </br>
+                    </br>
+
+                     <h4> Data collection </h4>
+
+                     <p> Data was transcribed onto sheets, mapped, noted and drawn. Then later replicating
+                       the drawn sketches on top of photos of the room without individuals in them. Full
+                       descriptions of the observations are discussed within the appendix.    </p>
+
+</br>
+</br>
+</br>
+                       <h4> Themes and key insights </h4>
+
+                       <img src="img/op.png" alt="This is an image." style="width:100%;"/>
+
+                       <div class="card card-5">
+                       <ol>Cant help/Apathy:
+                       </br>
+                         <ul> Inquiry 1: Attendants made comments directly to the chain of command, in relation to why these tasks were taken place: to incentivise, when asked how it made them feel individuals said “its my job”. </ul>
+<ul> Staff seemed unhappy, on 3 observations staff exited the room for longer periods of time, only coming in to offer drinks. On one occasion (a busy Friday), they stayed in the room, and watched. </ul>
+                       </ol>
+                       </div>
+                       <div class="card card-5">
+                       <ol>  Incentives:
+                       </br>
+                       <ul>Inquiry 1: Attendant showed me the list of tasks they had to preform, the list included incentivise such as food ( 4 times a day), free drinks, travelling to get the users cigarettes, and increase the comfort of the individuals within the room.  </ul>
+<ul> Inquiry 2 with head chief stated – “other pubs were doing it, so we caught on” – in relation to distribution of ‘Pokie food’ and other incentives. </ul>
+<ul>Mapping: Attendants moved around the room the most, giving drinks to every single person in the room </ul>
+<ul> All attendants were women. </ul>
+<ul> Inquiry 1: Attendants have a structure in which they are meant to follow – all of which indicate an incentive of some point. </ul>
+<ul> Almost all users got drinks, or asked for drinks, only a few took the food. </ul>
+</ol>
+</div>
+
+                       <div class="card card-5">
+                       <ol>Luck:
+                       </br>
+                         <ul>Mapping: Individuals scooped out machines, it was unusual if they walked in – and walked directly to a specific machine. </ul>
+<ul>Individuals didn’t stay at one machine for long, </ul>
+<ul> Individuals turned and watched when players would win, then return to their game. </ul>
+                             </ol>
+                           </div>
+
+                           <div class="card card-5">
+                           <ol>Sociability:
+                           </br>
+                               <ul>Mapping: Machines that had been used by someone else – other people would use that machine – the only people who didn’t follow that rule was the groups of friends. </ul>
+<ul>More groups were on Fridays, individuals played alone on Tuesdays.  </ul>
+<ul> Some pairs work together to play the game, a couple shared money, and separated to different machines.</ul>
+
+
+
+                             </ol>
+
+                             </div>
+
+                             <div class="card card-5">
+                             <ol>Restoration:
+                             </br>
+                                 <ul> Very few people left in the time I was taking the observations – the individuals who left, left in a hurry, or were irritable.
+                       </ul>
+                                 </ol>
+
+                               </div>
+
+                                 <div class="card card-5">
+                               <ol>Fun:
+                               </br>
+                                   <ul>The environment made me feel uncomfortable – like I was being watched, not only by the players (when they congregated around me) but by the staff.</ul>
+<ul> Fridays had more people standing around watching and smoking – Tuesdays were very antisocial.</ul>
+<ul> Tuesdays: people were stern, very antisocial environment, Fridays was the opposite, the pokies was a hub for groups – they cheered each other on. </ul>
+                                 </ol></div>
+
+                       <div class="card card-5">
+                                     <ol>Deterrence:
+                                     </br>
+                                         <ul>No one picked up a pamphlet, no staff had conversations with gamblers, other than when asking for drinks.</ul>
+                       <ul>Friends helped individuals leave – individuals who were alone, stayed for longer. </ul>
+                       </ol>
+                       </div>
+
+                       <div class="card card-5">
+                                       <ol>Culture
+                                       </br>
+<ul> Most people gambled with drinks, on Fridays a large proportion of those drinks were alcoholic, though, on weekdays, a large proportion of the drinks were caffeinated (e.g coffees, and coke).</ul>
+                                           <ul> The majority of individuals smoked; attendants would clean out ashtrays every time an individual would move. Fridays had more individuals standing and smoking – watching their friends play. </ul>
+                       </div>
+
+                       </br>
+                       </br>
+                       </br>
+                       </br>
+                       </br>
+                       <h4>Discussion:</h4>
+                       <p>Observations indicated a vary of insights into how individuals interact within the room. There was a strong contrast between Tuesdays and Friday nights, Tuesdays being very antisocial, whereas Fridays being highly social. Individuals didn’t play machines that people weren’t playing, likewise congregated around individuals who were playing, and watched individuals who were winning. The environment itself seemed uncomfortable, due to this concept of ‘watching’. Mapping indicated the intensity in which staff would provide drinks, targeting every single person in the room, moving in and out with quick pace. Mapping further indicated how people would scout machines, and how groups would congregate together, entering the room as a group and leaving as a group – suggesting sociability as a form of restoration and regulation – as individuals who gambled alone, did not leave the room within the observation time. Inquires indicated what attendants do to keep people “comfortable”, likewise, a slight notion of apathy due to it being their job. It had also been found that - that venue in particular adopted incentivise due to other pubs doing it – illustrating the power of industry regulation.
+                       </p>
+
+</br>
+</br>
+</br>
+</br>
+</br>
+
+</br>
+</br>
+<hr>
+</br>
+</br>
+
+<h3 id="part2-1-4">Archival Studies</h3>
+<div class="card card-5"> <blockquote>The aim of this study was to discover whether or not low socioeconomic
+  areas are being targeted. This method was developed due to increased theme of ‘socioeconomic’
+  unveiling within primary and secondary research yet no clear data, and as a method to investigate
+  the question: do pubs make money off the most disadvantaged?  </blockquote></div>
+</br>
+</br>
+</br>
+</br>
+
+
+
+  <img id="float" src="img/dad.png" alt="This is an image." style="width:50%;margin-right:30px;height:500px;"/>
+
+<h4> Approach </h4>
+
+<p>The approach of this archival study was
+   to collect government reports and attempt to correlate
+   weather or not the venues with the highest gambling net profit,
+   correlate with lower rates of socio-economic levels. All reports
+   are considered primary research as they are statistical data rankings
+   issued by the government. Due to the lack of time, analysing every suburb
+    in Australia cannot be done, therefore the data was cut off at the top 50
+     ranked venues by net profit.
+</p>
+</br>
+</br>
+</br>
+
+
+<h4> Data Sampling and collection </h4>
+    <p>-	Data will be collected from the liquor and gambling surveys:
+      4 documents were analysed in relation to net profit of gambling and which
+      suburbs have the top preforming venues. Data was then sampled from the ABS,
+      in regard to the socioeconomic level of NSW regions. Socioeconomic level was
+      calculated on a scale of 1-5 – 1 being the most disadvantaged and 5 being not
+      disadvantaged. (Census of Population and Housing: Socio-Economic Indexes for Areas
+       (SEIFA), 2011). Data was transcribed onto a excel document, then visualised on an infographic.  </p>
+
+     </br>
+     </br>
+     </br>
+
+     <img src="img/ar.png" alt="This is an image." style="width:100%;"/>
+
+
+   </br>
+   </br>
+   </br>
+ </br>
+ </br>
+</br><hr>
+</br>
+</br>
+</br>
+</br>
+</br>
+</br>
+
+
+             <h1 id="part3">Findings</h1>
+             <h4 id="part3-1"> The questions answered </h4>
+            <p>The findings present non-negotiable areas. Governmental regulation and industry regulation are areas in which a
+              solution space cannot be afforded. Though, this report aims to investigate the environment,
+              therefore, all areas will be explored, providing insight into what factors are enabling the
+              addiction, providing more insight into possible methods to counteract these factors within a new
+              solution space. </p>
+            </br>
+            </br>
+            </br>
+
+
+          </br>
+          </br>
+          <hr>
+          </br>
+          </br>
+
+
+              <div class="card card-5"> <blockquote> <ol> Government regulation – non-negotiable.
+            <ul>  -	What preventative measures are put in place by the venues in order to discourage gambling addiction. – are they enough</ul>
+            <ul>  -	How is gambling addictions dealt with in comparison to other person health problems in venues.  </ul>
+</ol>
+</blockquote></div>
+</br>
+</br>
+</br>
+</br>
+</br>
+</br>
+</br>
+<h3> How legislation could be heightening the gambling problem. </h3>
+</br>
+</br>
+<h4> Do people think about the odds? </h4>
+</br>
+
+  <div class="card5 card-5"> <p>"I had someone in this venue get a pamphlets and walk out the room, but I have also saw them come back 2 months later” Jackie  (Venue owner). </p> </div>
+</br>
+</br>
+</br>
+
+<img id="float" src="img/dan.jpg" alt="This is an image." style="width:50%;margin-right:30px;height:800px;"/>
+
+
+<p>Within the Gaming Machines Regulations Act (NSW, 2010). “Dangers of gambling must be displayed on gaming machines,
+  counselling signage must be displayed, and signage must be displayed on ATM’s and Cash-back terminals.”
+
+<p>Though during the dim light, the human eye has reduced readability. Governments have counteracted reduced
+  readability in warning signs, in areas such as road safety, but have not accounted for the intentional darkness
+  of the gambling room. Thus, decreased readability of a sign, increases the likelihood of that sign not being read. </p>
+
+<p>Even if the signs were able to be read, do they effect behaviour?</p>
+</br>
+</br>
+  <p>A study conducted by students of the University of Warwich, into testing weather or
+    not gambling warning labels effect behaviour, showed surprising results. It was found
+    that “the warning label did not achieve its desired effect of decreasing gambling levels,
+     rather, it increased the frequency in which participants gambled” (Newall, P. W. S., Walasek,
+      L, Singmann, H., & Ludvig, E. A., 2019). This is further explored by the use of connotations.
+      The brochures feature words like: ‘chance’ and ‘odds’. Evoking “fun, random luck and collective
+       engagement” (Robinson, 2018).  </p>
+</br>
+</br>
+
+       <img id="float-right" src="img/ods.jpg" alt="This is an image." style="width:50%;margin-right:30px;height:800px;"/>
+
+
+<p>Within contextual observations it was clear that no individual picked up a pamphlet.
+  Interviews likewise iterates as such “I don’t see people reading them” - Ali </p>
+
+<p>Individuals didn’t believe gambling was ignored, as they were aware of the pamphlets
+  and the think about the odd stickers, though they were made fun of, or
+   believed to ineffective: “Its takes more than a fucking business card” - Tim. </p>
+
+   <p>When interviewing a venue owner, she reiterated that they must implement the law,
+     as well as provide alternative language pamphlets to any individual who asks within
+      72 hours. She continued to provide me with three different language pamphlets.
+      She, alike the users, don’t believe they work – stating “they are window dressing”. </p>
+
+</br>
+</br>
+</br>
+</br>
+
+  <p>
+<img id="float" src="img/chance.png" alt="This is an image." style="width:40%;margin-right:20px;"/>
+
+    “Think about your odds”, was explained to be ineffective by
+         phycologist Georgia, as individuals
+         believe their “odds are good”, due to “false beliefs on chance”.
+         Riana never thinks about the “proper statistics”,
+         she believes she is too “optimistic” and able to “get it this time”. She didn’t believe
+         “you would actually loose”, likewise, unwilling to seek treatment as they might
+         “win the grand”</p>
+
+       </br>
+       </br>
+
+
+        <div class="card5 card-5">   <p>Therefore, it can be induced that even though, the content of the pamphlets
+           should assist – giving information about the odds and the fact the house always
+            wins – within the environment due to the lack of readability, the pamphlets go
+             unread- even if they were read – the content does not target the right audience,
+              if fails to apricate the nature of the behaviour disorder (APS, 2019).
+              and therefore, becomes obsolete. Individuals believe they can beat the chance
+              – reminding them about the odds, only increases this optimism. </p> </div>
+
+            </br>
+            </br>
+          </br>
+          </br>
+        </br>
+        </br>
+      </br>
+      </br>
+
+           <h4> Let there be no light </h4>
+
+           <ol>
+             <li>	at least the bottom half of such wall being constructed of opaque material. (Section 68, Gaming machines regulations Act, NSW, 2010)</li>
+             </ol>
+
+
+  <div class="card5 card-5"> <p>"One thing the room does well is – cutting you off from reality. - one big game” Anon</p>  </div>
+  <img src="img/dark.png" alt="This is an image." style="width:100%;margin-right:20px;"/>
+
+
+
+
+
+
+  <div id="ed">
+
+
+
+   <p>  This was reiterated within user journey maps – problem user Riana, explicitly stated
+     that she would enter with the intent of getting lunch, but end up losing track of time,
+      and eat dinner instead.  Individuals likewise made comments on not being able to see
+      clocks, reiterating that individuals “loose time in there” – Tim. Phycologist Georgia,
+       stated that rooms are designed into order for gamblers to not know what time of day it
+       is, stating that the concept is dark along with its “atmosphere”.  Attendants within
+       the room itself, not only made comments of the lack of time, but safety. Clarissa
+       stated due to the lack of windows and public access “if something were to happen in
+       that room, it could be a while before anyone knew”.When asking a venue owner why the law was set up
+        in such a way, she mentioned the fact that the rooms are smoking rooms, an incentive adopted so “people don’t have to leave the room in order to have a cigarette”
+        – reducing restoration, as gamblers don’t have to go outside, subsequently, unable to see natural light. </p>
+    </div>
+
+
+  </br>
+  </br>
+
+             <p>
+                 Blocking the light from the users negatively effects problematic gamblers, as their
+                 spatial awareness and awareness to the passage of time, diminishes. This law is aimed
+                 to deter the public, by ensuring they don’t get drawn in, due to seeing people win.
+                 “Playground rooms” (Finlay, n.d.) have been found to decrease excessive spending, as
+                  they allow for more light. The Department of Consumer Studies conducted a study into
+                   the effects of reduced natural light. The findings show that there is higher restoration
+                   (“extent to which a setting psychologically refreshes an individual facing a high level
+                    of environmental stress”) (Finlay, n.d.)), in gambling environments that have natural
+                    daylight, in comparison to rooms that are completely dark. “Users were able to recover
+                     and analysis weather or not they wanted to continue gambling.”.
+                    </p>
+
+                  </br>
+                  </br></br>
+                  </br>
+                  <img src="img/window.png" alt="This is an image." style="width:100%;margin-right:20px;"/>
+
+                  <div class="card5 card-5"> <p>Thus, there remains a conflict of interests from the venue operators, the law and the users.
+The governments are motivated by public safety, the venues are motivated by keeping people within the room, but the users need increased restoration levels, which could be done by through access to natural light, or increased passage of time.
+</p>  </div>
+
+</br>
+</br>
+</br>
+</br>
+</br>
+<h4> Let there be alcohol </h4>
+
+<ol>
+  <li>“the gaming room must be located in a bar area of the hotel,” (Section 68, Gaming machines regulations Act, NSW, 2010)</li>
+  </ol>
+
+  <div class="card5 card-5"> <p>“There's less people willing to go to a pub to drink - pubs have to provide something more, you know” - David. </p>  </div>
+</br>
+</br>
+</br>
+</br>
+
+<img id="float-right" src="img/alc.png" alt="This is an image." style="width:50%;margin-left:30px;"/>
+
+
+          <p>Australian institute of family studies conducted research into Gambling in Suburban Australian,
+            suggesting a separation of alcohol in gamming rooms. As there was a higher – intensity of EGM use,
+             with alcohol present (Australian Institute of Family Studies, 2019).  </p>
+
+             <p>But why is it a problem? Alcohol creates a “reduction in your executive function, so judgement, your decision making.” (Newsbeat, 2014) Therefore, not only creating more violent behaviour if they loose, but not allowing them to “restrict spending” (APS, 2019), to the best of their ability. Therefore, if the definition of ‘problem gambling’ is spending money you cant afford – then a casual gambler, drunk, making poor decisions, has the same likelihood of being problematic, then a pre-established problem gambler.  (Newsbeat, 2014) </p>
+      </br>
+
+
+</br>
+</br>
+
+
+      <img id="float" src="img/drunk.png" alt="This is an image." style="width:30%;margin-right:30px;padding-top:30px;"/>
+
+<p> The majority of individuals interviewed mentioned alcohol related violence within the EGM room,  “"More issues on pokie side -
+  last fight we had here was in the pokies" ALI. A casual gambler said he had been slapped in the face, and
+  attendants felt unsafe, one had a negative experience with a man entering the room with a knife.  This reiterates alcohol
+  correlating with poor decision making, and risk taking behaviour  (Newsbeat, 2014). This was explained further by phycologist Georgia. “I think alcohol has a huge effect
+  on gambling. I think the drunker someone is the more likely they are going to make poor decisions, the more likely they are going to spend more than they should.”.
+   Venue owner Jackie also made a comment saying it “exacerbates the gambling”. </p>
+
+
+   <img id="float-right" src="img/dont.png" alt="This is an image." style="width:40%;margin-left:30px;padding-top:30px;"/>
+</br>
+<p>Contextual observations suggested that most people gambled with drinks, on Fridays a large proportion of those drinks were alcoholic. Gambling attendants constantly offered drinks to every individual within the room.
+  This was further investigated through journey mapping, alcohol being a key factor in how casual gamblers end up at the gambling venue (Clarissa, Georgia, Tim).
+   </p>
+
+ </br>
+</br>
+</br>
+
+
+<div class="card5 card-5"> <p>Thus, with the evidence leading to how problem gambling and alcohol
+  correlate, yet, governments have made it illegal to not have the bar located near the room, or
+  available to the room, it questions why this law is be present and how to increase the restoration
+   of an individual with decreased reason. </p>  </div>
+
+
+ </br>
+</br>
+</br>
+
+</br>
+</br>
+</br>
+
+<h4> Let there no marketing </h4>
+
+<ol>
+  <li>"A hotelier or club must not display or cause to be displayed any gambling-related sign: that draws attention to gambling activity, uses a term that associates or relates to gambling" (Gaming Machines Act 2001 No 127.)</li>
+  </ol>
+
+  <div class="card5 card-5"> <p>“Every place you go has vip room or dragons den or whatever their word for it is, you can’t say gamming room – that’s illegal. But vip – your important, its our special area for you – it’s in our face. All the time. " GEORGIA </p>  </div>
+</br>
+</br>
+</br>
+</br>
+
+<img id="float" src="img/mark.png" alt="This is an image." style="width:50%;margin-right:30px;"/>
+
+
+          <p>The laws in relation to marketing are successful to an extent. They are restrictive, and have both the direct user,
+            and the publics needs at heart. By why does this not work?</p>
+
+             <p>V.I.P, stands for very important person. This is the most common use of promotional material used by venues to address
+               gambling rooms. The law clearly states that venues cant use words that associate
+               with gambling, and the word VIP is not illegal.  But what are the effects of VIP in
+               the context of gambling.  VIP and its effect is actually described - “It teases an
+               invitation and lures with its unspoken description.”. (Marlowe, n.d.) V.i.p within its
+               word states that these people are important, and arguable the connotations of the word are
+               more inviting, then “gamming room” as one is objective, and the other is subjective. </p>
+      </br>
+
+
+</br>
+</br>
+<figure class="image-container">
+<img src="img/vip.png" alt="This is an image."style="width:100%;"/>
+<figcaption>IMG SRC: http://www.ispace.com.au/gaming_vip_signage.php </figcaption>
+</figure>
+
+<p>Throughout the interviews an mentioned frequently, was the use of VIP signs outside of the pub/hotel. The element of
+  marketing gambling, compared to the others was seen to not contradict the need of the user, though the word itself – was seen as enabling. Individuals mentioned how it is the first thing they see, and because of that “they weren’t doing anything to deter it at all” – Tim., likewise, mentioning how it reflects the special treatment “there saying your special” – Georgia.</p>
+</br>
+<img id="float-right" src="img/stop.png" alt="This is an image." style="width:40%;margin-left:80px;padding-top:30px;"/>
+</br>
+<p>V.i.p signs are industry regulated, venue operator Jackie discussed that
+  “some very clear sausage”, came up with the concept and all pubs followed as
+  “it doesn’t infringe on any laws”.  She continued to explain that the advertisement laws,
+  aren’t put in place to deter gambling, rather – deter underage gambling.
+</p>
+
+</br>
+
+<p>Marketing laws regulate venues, they regulate the tv, but they don’t regulate the internet. Within 10 mins of searching on you tube 5 gambling app ads popped up.
+Specific Facebook pages are dedicated to marketing specific pubs – in which “pay out the most”, having nearly 80,000 members ("Playing Pokies hints, tips and tricks", 2019). There is a myriad of vlogs on you tube where you can watch people gamble – where you can watch them win, but never watch them loose (Youtube, 2017).
+</p>
+<img src="img/you.png" alt="This is an image." style="width:100%;"/>
+</br>
+</br>
+
+</ul>
+</br>
+</br>
+</br>
+</br>
+<hr>
+</br>
+</br>
+</br>
+</br>
+
+<h3> But how is gambling compared to other addictions in Australia? </h3>
+
+
+
+
+
+
+
+ </br>
+ </br>
+ </br>
+<h4> Education </h4>
+</br>
+<div class="card5 card-5"> <blockquote>“There was no healthy Harrold for the pokies - I never sat in a class and got taught the dangers of gambling” - Tim </blockquote>  </div>
+</br>
+<img id="float-right" src="img/education.png" alt="This is an image." style="width:50%;margin-left:20px;"/>
+
+
+          <p>Tim made a statement that highlighted a key factor into the lack of equal education across all addictions.
+            Early prevention occurs when schools and education facilities, discuss the adverse risks of risk taking behaviour
+             “ assist(ing) them to make healthy and safe choices” ("Drug education", 2018)
+. While sexual education, other addictions are mandatory within P.D.H.P.E, the gambling inquiry report stated:
+ “While no elements of the NSW curriculum explicitly relate to gambling, in mathematics, students have opportunities to
+  explore chance and statistical probability.” (Productivity commission, 2010). Mathematics, fails to equate to addiction
+  prevention in comparison to other addictions, as it provides no discussion on “external influences such as, media, family
+  and peers” and it fails to provide people with “protective behaviours”. ("Drug education", 2018)
+
+</p>
+</br>
+             <p>Interviews conducted found a high-risk factor being peer influence. Stating “my mates were doing it, it was just the thing to do” – Tim. Individuals stated they would go into the pub and feel inclined to go into the pokies. This peer influence has the ability to lead to problem gambling, alike other addictions and high-risk taking behaviour. And even though Nicola (former industry employee) stated: “The first response would-be education” – the government hasn’t taken the first step, to solving this issue.  </p>
+      </br>
+
+
+
+</br>
+</br>
+</br>
+
+<h4> RCG and RSA</h4>
+
+<div class="card5 card-5"> <blockquote>“Like I got my RCG and I thought, well is this meant to help?” - Georgia</blockquote>  </div>
+</br>
+</br>
+</br>
+<img id="float" src="img/bartender.png" alt="This is an image." style="width:50%;margin-right:20px;padding-top:20px;"/>
+
+
+          <p>The RSA (responsible service of alcohol) and the RCG (responsible conduct of gambling) is a legal requirement for all bar staff to have. Within the interviews - a common thread was the contrast from RSA and RCG – you can kick people out because of alcohol, but not gamming. (ALI).  Casual gamblers didn’t know what staff could do, “I know you can bar yourself from drinking – but can you with gambling?” -Tim.  All attendants stated that they have never used anything they learnt from their RCG, one individual stating “I don’t remember my RCG” – Clarissa. All observers stated that there was a “double standard”
+
+</p>
+
+<p> When asking the former department of industry employee, she mentioned "How can bar staff - How are they supposed to determine is that? How do You know, it's a problem?”. Rising the theme of identification. </p>
+</br>
+
+      </br>
+
+
+      <img id="float-right" src="img/hi.png" alt="This is an image." style="width:30%;margin-left:90px;padding-top:30px;"/>
+
+    <p> Though, within the RCG, individuals are provided with a list of behaviours too look out for, in
+      relation to problem gambling. Alike alcoholism, yet, unlike alcoholism, staff cannot act on gambling.
+       (Department of Industry, 2018) 90% of the gambling course work is about mediation, rather than intervention.
+        When showing Nicola this information, her attitude had changed – stating she was surprised and mentioning
+         that there should be a voluntary register. In which there is – self exclusion. But very few people know about it,
+          as it cannot be mentioned directly to gamblers, which is discussed within the RCG itself. </p>
+
+</br>
+</br>
+
+          <div class="card5 card-5"> <blockquote>The lack of identification and education has created an environment where the problem isnt ignored, but ineffective in deterring. Arising a common problem – the problem gambler must be able to help themselves, as governments or venues cannot assist. But why?</blockquote>  </div>
+
+
+
+
+        </br>
+        </br>
+        <hr>
+        </br>
+        </br>
+        </br>
+        </br>
+
+        <h3> The ‘conspiracy’ </h3>
+
+        <div class="card5 card-5"> <blockquote>"its either a conspiracy and they want us to gamble, " TIM</blockquote>  </div>
+
+</br>
+</br>
+<p>The total annual gambling expenditure is 23 Billion, government profit $5.8 Billion (Scott & Heath, 2016).
+  Suggesting why news articles have stated “Gambling pays off… for Australian governments” (Steketee, 2015).
+  Though, this governmental tax is said to contribute back into Australian community’s. Casual gambler
+  Tim counteracts that statement by saying “Id like to see those receipts ". </p>
+</br>
+
+  <img id="float-right" src="img/goverment.png" alt="This is an image." style="width:50%;margin-left:20px;padding-top:20px;"/>
+
+<p> Throughout the interviews, the concept of ‘not helping because they earn to much money’ had been discussed from multiple different
+  stakeholders, Casual gambler Tim explicitly stated it was a conspiracy, observers believed there was a conflict of interest – and were
+  reluctant to speak up against the problem because it was their job, venue owner Jackie mentioned the catch 22, and the conflict of interest,
+   but shifted blame to the governments – stating “it is really biting the hand that feeds you”. Likewise, the government, refused to admit there
+   was a problem, but doesn’t believe the government should be underfired because they don’t have a conscious – laws are put in place to regulate
+   the market not the problem gamblers. To ensure that all businesses follow the same regulations, so no one is benefiting more then the other,
+   a concept called ‘Industry regulation’.  Most observers and regulated due to this, shifted the argument to self-regulation – as “they are all adults”
+    – Nicola.  </p>
+
+
+
+
+    <div class="card5 card-5"> <blockquote>With the lack of government regulation addressing the gambling impact on the user – the markets are left to regulate themselves which leads too: </blockquote>  </div>
+
+
+
+
+</br>
+</br>
+</br>
+</br>
+<hr>
+</br>
+</br>
+
+<div class="card card-5"> <blockquote> <ol> Industry regulation – non-negotiable.
+<ul> - What is A responsible gambling environment ? </ul>
+<ul>  -	Do the staff/ management create polices to encourage behaviour?  </ul>
+</ol>
+</blockquote></div>
+</br>
+</br>
+</br>
+</br>
+</br>
+</br>
+</br>
+<h3> Responsible Gambling </h3>
+</br>
+</br>
+<h4> What is a Responsible Gambling enviroment </h4>
+</br>
+<div class="card5 card-5"> <blockquote>“Hard to say, doesn’t exist, id have to. Use my imagination for that. " - Luka</blockquote>  </div>
+</br>
+</br>
+<img id="float-right" src="img/resp.png" alt="This is an image." style="width:50%;margin-left:30px;padding-top:20px;"/>
+
+
+          <p>Responsible gambling originated through a Productivity Commission’s 1999 inquiry into
+             Australia’s gambling industries (Australian Government, 1999). It highlighted a key area,
+              that venues must aim to minimise harm. By 2000’s ‘responsible gambling’ became widely known.
+               Though, there has been continues emphasis on the role of the individual to seek help. Even
+               though “addicts usually cant stop doing the thing they’re addicted too” ("Addiction", n.d.)
+               and as a society “people fear requesting assistance, primary among them not wanting to seem
+               weak, needy or incompetent” (Tugend, 2007) </p>
+
+             <p>When researching what ‘responsible’ gambling is, two core features were mentioned: “protection of vulnerable gamblers and
+                ethical and responsible marketing”, ironically, that same organisation stated: “Gambling should be treated
+                as a fun pastime” ("What is Responsible Gambling and How It Affects Players and Companies", 2016).
+                 “Responsible gambling is having fun – it should be entertainment – there’s always the hope of winning, the expectation is that I’m probably
+                  going to loose, but if I’m lucky I might have a win”. Dr Clive Allcock (responsible gambling fun trustee) (Youtube., 2019) </p>
+      </br>
+
+<iframe width="760" height="315" src="https://www.youtube.com/embed/GeVjJOwqubc?start=1" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</br>
+</br>
+
+
+
+<p> But why is ‘fun’ a problem? </p>
+<p>Because of conditioning (Augustyn, n.d.), if gambling being seen as fun it normalises the game, severity will be reduced. This will in turn, create emotional blunting (Schimelpfening, 2019), where individuals become immune to concept of losing money, until they realise – how much they have lost. Discussed throughout interviews, but strongly reiterated by problem gambler Riana: “You didn’t think you would actually loose” – Riana. Problem gambler ANON likewise mentioned how “easy it is to objectify the machines” – Leading to a core theme of self-regulation – specifically, why individuals cannot set limits.  Marketing gambling; with an average loss of 7,600 per person, as ‘fun’, is irresponsible. “Fun” doesn’t “protect vulnerable gamblers” (definition of responsible gambling), nor is it ethical marketing gambling as fun</p>
+
+
+
+<img id="float" src="img/fun.png" alt="This is an image." style="width:40%;margin-right:30px;padding-top:60px;"/>
+</br>
+<p>When asking Venue owner Jackie, about this statement from the Responsible gambling
+  foundation she reverted back into the ‘conspiracy’ -  "I think that, responsible gambling
+  in Australia, make so much money, the NSW and state governments, -- look, id probably say
+   his convinced himself that. ",  in fact Jackie rebuts any notion that gambling is fun –
+   if it was seen as fun, “it worried” her. </p>
+
+<p>Former government employee, likewise, mentioned that gambling is designed to be entertainment,
+   and has a right to be fun for all individuals – mentioning the concept of civil liberties.
+   If the government were to get rid of the game for everyone, then the people who do, gamble
+   responsible will be negatively affected. Though Nicola likewise mentioned a case of an individual
+   who had dementia, and no one had realised until they checked his saving – further mentioning a
+    voluntary register (which already exists). <p>
+
+   <img id="float-right" src="img/yy.png" alt="This is an image." style="width:50%;margin-left:30px;padding-top:80px;"/>
+</br>
+<p>When interviewing attendants – no one believed a responsible gambling environment existed. Nor, could imagine one.
+  Stating they would “have to use their imagination” - Luka, and they “can’t imagine a more irresponsible environment” – Clarissa.
+  Within observations, no reduction in harm measure were put into place, other than “think about the odd” stickers and pamphlets,
+  that were left unused. The room seemed unrestricted, with only one staff member in the room, getting drinks for everyone there.
+   </p>
+
+ </br>
+</br>
+</br>
+
+<div class="card5 card-5"> <p>
+  </br>Therefore, the original intent of the commission ensuring venues created environments where they reduced harm,
+  is unacknowledged, even though there are regulations (discussed previously), the report provides
+   no formal guidelines for venues, the only guideline provided is the concept of ‘fun’.
+ </br></br>Though – Jackie further commented that the only aspect of the environment at the moment that is
+   responsible is: “we don’t encourage people to put more money in”. Therefore, the majority of individuals
+   who work within gambling, do not know what a responsible gambling environment looks like, but they do know what it isn’t.... </br></p> </br> </div>
+
+
+ </br>
+</br>
+</br>
+<hr>
+</br>
+</br>
+</br>
+
+<h4> The Incentives </h4>
+</br>
+<div class="card5 card-5"> <blockquote>
+  What is a responsible environment? </br>
+“we don’t encourage people to put more money in” – Jackie.
+</br>
+</br>
+
+Why was the role of a gambling attendant formed?</br>
+“To encourage people to sit there and spend more money” – Jackie.
+
+</blockquote>  </div>
+</br>
+</br>
+
+<div class="card5 card-5">
+</br>
+  <h4>Case study – “fresh food jackpot”:</h4>
+
+<p>  ALH is the market leader in hospitality in Australia, supplying over 300 licensed venues, owning over 12,000 pokies
+  machines ("ALH Group", n.d.). They run “Australia’s biggest pokie empire”, though, owning 75% of the companies stakes,
+  was owned by Woolworths and has been since 2004 (Gladstone, 2018). The trouble began, when Woolworths began being investigated
+  (Mitchell, 2019). They were named the “‘worst' pokies operator over free drink scandal” (Toscano, 2019). The business used
+  incentives like free drinks, food and vouchers all with the aim of  “trying to keep them in." The staff were told to spy
+  on the patrons to figure out further incentives for the businesses. Staff are “told to do it by their bosses”. (Toscano, 2019).</p>
+  <img src="img/wool.png" alt="This is an image." style="width:90%;margin-left:30px;"/>
+<p>ALH and Woolworths, were targeting gamblers, incentivising them to continue playing, going directly against the intent of
+  the concept of venues conducting responsible gambling environments.  “We actually paused all of these considerations… to address
+  our responsible gaming commitments, because you have to do these things for the right reasons and not for the wrong reasons,”. (Hatch, 2019)</p>
+  <img src="img/staf.png" alt="This is an image." style="width:90%;margin-left:30px;"/>
+<p>Though, these incentives and deception has been widely known to be used by casinos for years, only recently,
+  there has been a shift to draw those tactics into the social environments of pubs.” (Druce, 2019) The responsible gambling reform stated
+  "Regardless of that it is deeply immoral. No company has the right to engage in behaviour designed to increase addiction.". (Malley, 2019)
+The irony is: on the ALH website they brag about “not participate(ing) in any campaign that might promote problem gambling. ("ALH Group", n.d.).</p></br>
+
+</div>
+
+</br>
+</br>
+<p>But it begs the question: why are they in trouble, but pubs and hotels who conduct similar behaviour (offering free drinks, food and privileges) are not. </p>
+
+
+   </br>
+   <div class="card5 card-5">
+     </br>
+<p>Every single person interviewed believed that gambling was incentivised by venues, including the venue owner.</p>
+</br>
+</div>
+</br>
+<img id="float-right" src="img/wait.png" alt="This is an image." style="width:50%;margin-left:30px;padding-top:80px;"/>
+
+  <p>The users believed "As long as you keep putting money into the machines they will
+  keep servicing you” -tim, stating they want to make you feel comfortable.
+  Observers believe its to keep “people in the pokie area for as long as possible”
+  – Jordan, reiterating the concept of comfort (luka), when asked why they believe it
+  is because “once you leave the room, you have a higher chance of stopping gambling”
+  – Georgia. Upholding the theme of restoration, through exiting the room (discussed
+  previously in -let there be no light).  </p>
+
+  <p>But what about a venue owner: When asked weather or not providing free food and
+    drinks incentives gambling, she said no “I don’t think it would change much”, when
+    asked what the role of an attendant was – she said “to encourage people to sit there
+     are spend more money – 3 minutes they took to go to the bar – 3 minutes they could be
+      pumping in much more money”. When asked weather or not venues could incentives, she
+      said “of course that’s what they do with free food and drink”, she continued to mention
+      that it was a fine line, and they don’t incentivises to play, just to stay. When asked
+      about how she felt – she said “if they are going to put money in, they are going to
+      put money in” – Jackie. </p>
+
+      <p>To gain insight from a phycologist into incentives, Georgia was asked to make a comment on
+        Jackies statement
+: "It’s the same thing!. You want people to stay inside the room obviously you want
+people to play. A lot of places if your in there, and not playing, they kick you out.” GEORGIA
+</p>
+</br>
+<p>   So its clear that there are incentives, and the reasoning behind these incentives, is to increase revenue from EGM’s, as venue owners are competing based of gambling net profit.  But how does this make them  feel?</p>
+<img id="float" src="img/job.png" alt="This is an image." style="width:40%;margin-right:50px;padding-top:30px;"/>
+</br>
+<p> The Users </p>
+
+<p>“it was nice to not have to leave my chair.”- ANON. Riana believed that “it just keeps you in there”,
+  because “your just comfortable”. Reiterating the theme of comfort.  </p>
+
+<p> The Staff </p>
+
+<p>Observers had a mix of apathy and empathy, due to it being their job.
+  Luka believed the people were “kinda gross – antisocial weridos who play games non stop” –
+  though he stated “its your job- so you aren’t going to complain”.
+  Jordan spoke about the concept of incentivising being “disgusting”,
+  though the gambling itself likewise “gross me out”. Jordan spoke about
+  giving individuals awareness about gambling is not in “your best interest –
+  because they (your employer) won’t make much money. Clarissa had increased
+  empathy stating, “its heartbreaking”. Whereas Georgia made a comment “pokies
+  is what pays your wages”.
+The regulators don’t believe they are “getting into anyone’s heads” – Jackie,
+ both the venues owner, and former industry employee stated “we are responsible
+ for ourselves” – Nicola.
+ <p>
+ </br>
+ </br>
+<p>So now that it is clear, they do, what methods are used?</p>
+</br>
+</br>
+</br>
+<h3> incentive Methods </h3>
+
+</br>
+</br>
+<h4> Staff Methods </h4>
+
+<img id="float" src="img/sm.png" alt="This is an image." style="width:40%;margin-right:50px;padding-top:30px;"/>
+
+<p>Through contextual observations it is clear that staff do have a procedure based around “keeping people comfortable”. At a specific pub,
+  the gambling attendant made constant rounds of drinks, they targeted every single person on a machine that was playing – not people who watch.
+   They would get orders, and go back to the bar. They would bring out plates of food. Almost everyone ordered drinks,
+   with the vast majority being unpaid. Through inquiry she showed
+   the her procedure – she must greet customers, clean, offer nuts with each drink, distribute pokie food 4 times a day – never watch, provide
+   drinks and go to the service station to get smokes for users. </p>
+
+
+
+<p>To further investigate the use of pokies food, I inquired with the head chief of that pub he stated: “The money we invest – always comes back – back into the kitchen” Ardian. When asking Jackie, she mentioned that it “comes back to casino culture” Jackie. Specifically, “women walking around with trays of drinks”. </p>
+
+
+<h4> The use of Women  </h4>
+
+<img id="float-right" src="img/women.png" alt="This is an image." style="width:40%;margin-left:50px;padding-top:30px;"/>
+<p>Within contextually observing – all gaming room attendants, at the time happened to be women. To find out weather or not
+  women are used as a method of incentivising – an extra interview question was added. Attendants believed that there were
+  more women in attendant roles, due to “woman are attractive and there are a lot more male gamblers” – Luka. Jordan spoke
+  about women being tipped more, a similar comment was mentioned by Ali “I know one of the attendants here keeps feeding drinks
+  to the gamblers just to get more tips” – Ali.  </br></br>Thus, it can be induced, that incentivise are not only used by venues to earn
+  increased revenue, but such incentivise are used by attendants to earn extra revenue.  To answer this question, I asked
+  Clarissa, a follow up question at a later date. She said she asks nicer, and is more willing to give people incentives if
+  they tip (like going to get them smokes) “I don’t mind doing them, if I get extra money for it”. </p>
+
+</br>
+</br>
+</br>
+<h4> No play – no stay. </h4>
+<img id="float" src="img/no.png" alt="This is an image." style="width:40%;margin-right:20px;padding-top:30px;"/>
+<p>The ‘no play – no stay’ policy, directly contradicts Jackie’s concept of: not
+  incentivising to play but incentivising to stay. This incentive was explored through user journey mapping,
+   all casual gamblers – were invertibility forced to gamble due to venue policies and because they smoked.
+    After a certain hour, the public bar
+   smoking area closes, and the only place left to smoke, was the pokies. They were unable smoke without playing - therefore had to play. </br> </br>Thus – in order to stay
+    – you have to play. Which “pushes the hand” of the gambler. </p>
+
+
+
+</br>
+</br>
+
+
+<div class="card5 card-5">
+</br>
+  <h4>Case study – Loyalty Programs:</h4>
+
+<p> Alcohol is the only incentive that is illegal to give gamblers, though, this law can be bypassed under loyalty programs. (Department of Industry, 2018),
+  to further explain this, I contacted Kate De costa – NSW Campaigner of the Alliance for gambling reform.
+  She mentions: “loyalty programs help individual venues keep their patrons at their establishment, and increase the gambling
+  losses (=revenue for venues). The conduct of the industry in NSW - in clubs and hotels - has been historically to maximize revenue from poker machines. The conduct of governments of all types has historically been to allow them to do this.”</p>
+
+<p>“Of course you'd want your gambling patrons to stay at your pub and not go next door, so you give them rewards.” Kate de Costa</p>
+</p>
+  <img src="img/fd.png" alt="This is an image." style="width:90%;margin-left:30px;"/>
+<p>Chatswood RSL. Chatswood RSL uses a loyalty scheme which discounts food, provides loyalty points,
+  and gives you a membership only area in the RSL. The RSL spent 1,124,213 million on their loyalty
+  program in 2017, in comparison, they spent 27,500 on wages.  Though, Chatswood RSL states “they
+  continue to be sustained by EGMs”. Poker machine revenue (28,861,310) was 12x the amount of bar
+  revenue. All of which is gradually increasing over time. They are planning to open an Asian eatery
+  within an indoor/outdoor gaming area, with in intent of drawing more people in. (Chatswood RSL, 2017).</p>
+
+  <img src="img/ff.png" alt="This is an image." style="width:90%;margin-left:30px;"/>
+<p>To investigate whether or not loyalty programs work, in, incentivising problem gamblers, current
+  addicted gambler Riana discussed that loyalty programs have 4 tires, bronze, silver, gold, and
+  platinum – “bigger discounts from the points you get playing on the pokies”. Such discounts include
+  “Free cakes”, “$200 Woolworth vouchers” and “Free drinks and food” at the venue. She believed royalty
+   programs enable her, as she gets vouchers every month, reminding her to gambler, she doesn’t like going
+   to any other place as “if we lose or if we win, were like omg we aren’t getting any points for this”,
+    likewise believes free food is enabling as she will continue playing for longer in order to get free
+    dinner – likewise she “live(s) for, free shit”. </p></br>
+
+</div>
+
+</br>
+</br>
+</br>
+</br>
+<hr>
+</br>
+</br>
+</br>
+</br>
+
+
+<h3> The ‘catch 22’ </h3>
+
+<div class="card5 card-5"> <blockquote>"I mean its awful that they are the way they are, but they also provide the venue with revenue that they otherwise wouldn’t have" - Jackie</blockquote>  </div>
+
+</br>
+</br>
+<p>Venues currently remain in a predicament, of administering RCG and upholding their business
+   model to increase revenue. When asking the regulators they responded, “it’s a catch 22 –
+   without them a lot of venues wouldn’t be able to exist“ – Jackie, Nicola further agreed with
+   such statement. Observers believe that they cannot speak out against gambling at work because
+   “it’s a conflict of interest” -Jordan and “The pokies is what pays you wage – the whole pub
+   business relies on problem gamblers to keep it up” – Georgia. This is what the term ‘the house
+   always wins’ refers to.  </p>
+</br>
+
+<img id="float-right" src="img/boss.png" alt="This is an image." style="width:50%;margin-left:20px;padding-top:20px;"/>
+
+<p> Thus creating a conflict of interest – venues need gambling to occur
+  in order to stay alive, so they have incentives to enable, rather than
+  deter. The industry regulates itself in regard to the layout of the room,
+  the marketing, and the incentives to increase foot traffic, all of which
+  were implemented because “Other pubs were doing it, that’s why they wanted
+   to do it here. " Adrian. Venues need to incentivise in order to gain revenue,
+    as they are a business within a competitive market. </p>
+
+<p> When questioning the ethics of this enabling, the venue
+  owner was quick to shift blame to a lack of government regulation,
+   that fact its not against the law, and stating “we aren’t forcing
+   their hand – they are adults”. Likewise, provided a similar statement
+    to the government, but saying the are “very involved in giving back
+    to the community”. Attendants believed this behaviour was “disgusting” – Jordan, but also, apathetic, as it “is your job” – Luka.
+
+</br>
+</br>
+<p> When discussing with a problem gambler how ‘the house always wins’ made them feel,
+  she likewise was slightly apathetic: "It’s not that good when you think about it.
+  But if you win – then it’s all right" – Riana. Only causal gamblers called it a conspiracy.
+</p>
+
+
+<div class="card5 card-5"> <blockquote>
+Laws and regulations are aimed to deter, yet, from this data it is clear that it isn’t, why?
+Because of profit/business models and “mediocre government regulations” (Jackie). There is
+a heavy focus on protecting the public rather than the problem gamblers, likewise, using the
+ revenue from problem gamblers for “community” related projects.  This concludes the two
+  environments that are non-negotiable areas. Even though, laws aren’t ignoring – but they
+  are outdated and leading to enabling, and venues admit that they are enabling – we as
+   designers cannot change the law. Importantly, if we alter the industry regulation,
+   we could be creating a new problem – how to keep the industry alive.
+ </blockquote>  </div>
+
+</br>
+</br>
+</br>
+</br>
+<hr>
+</br>
+</br>
+<h4> Summary </h4>
+<div class="card5 card-5"> <blockquote>
+
+<ol>
+  How Industries enable and address gambling addictions.
+  <p>What preventative measures are put in place in order to discourage gambling addiction.  – are they enough </p>
+
+  <ul>Answer: No </ul>
+
+<p> Why:</p>
+  <ul>	Campaigns are failing to work. - as problem gamblers believe they can beat the odds – and made fun of</ul>
+  <ul>	Combination of alcohol and gambling increases excessive spending</ul>
+  <ul>	Window regulations assist the public, but not problem gamblers due to lack of special awareness</ul>
+  <ul>Government laws are based about regulating the market – but don’t help the problem gamblers.</ul>
+  <ul>	Venues are collectively banning together to bypass laws and promote gambling – with the use of VIP.</ul>
+  <ul>The internet is unregulated</ul>
+  <ul>	It’s a catch 22 – venues need to earn revenue but also want to help gamblers</ul>
+
+
+
+  How is gambling addictions dealt with in comparison to other person health problems.
+
+  <ul>Answer: They are dealt with poorly compared to others</ul>
+
+  <p>Why:<p>
+  <ul>Attendants and pub owners cant administer their RCG, but can administer their RSA.</ul>
+  <ul>There is no education given to secondary schools</ul>
+
+
+  What is a responsible gambling environment?
+
+  <p>Answer:</p>
+  <ul>Responsible gambling is fun – which conditions individuals to be numbed by the losses</ul>
+  <ul>	A responsible gambling environment is meant to reduce harm – but no guidelines are given to venues on how to do that.</ul>
+  <ul>	No one really knows what a responsible gambling environment looks like.</ul>
+
+  Do the staff/ management create polices to encourage behaviour?
+  <ul>Answer: Yes</ul>
+
+  <p>Why:  Because the venues need revenue
+  Because the problem gamblers are responsible for themselves – venues believe problem gamblers will gamble anywhere no matter if there are incentivise.
+  Too keep people comfortable so they don’t need to get up – as getting up will reduce the amount of money venues earn
+  Because it’s not unethical to incentivise to stay – it’s only a problem when you incentivise to stay – which they invertible do,
+</p>
+  What are these policies
+
+  <p>Answer:</p>
+  <ul>Free food and drinks</ul>
+  <ul>The use of women</ul>
+  <ul>The no play no stay policy</ul>
+
+</ol>
+
+</blockquote>  </div>
+
+</br>
+</br>
+
+<h4> Discussion </h4>
+<div class="card5 card-5"> <blockquote>
+
+  The environment itself is very limited – the solution space is quite small. Governments cant regulate it – as it will be a breach on civil liberties, thus base laws around regulating the market. Venues are restricted to what they can do to help, due to market regulation. It is leading to a focus on self regulation. Laws and venues cant protect people from themselves – that is against our civil liberties and human rights, we need to give people the tools, to help themselves, because the definition of a problem gambler – is someone who looses money they cant afford – only the individuals themselves, can determine that. If we can’t change the law – this is the law, this is what we are left with – a bunch of laws that either don’t do much or enable the problem. And a relucantance to change these laws, because the govemrnet refuses to admit there is a problem, and its meant to be fun.
+
+
+</br>
+</br>
+But what areas remain?
+</br>
+</br>
+If the law cant help, if the venue cant help, how can you expect individuals, who are known for not getting help – get help?
+</br>
+</br>
+“Very difficult, very difficult and I think this is the heart of the issue – how do people that need help get help – maybe that could be - that perhaps goes to the side of the products that you might want to develop to help people that you might want to think about”.   – after venues
+
+</div> </blockquote>
+
+
+</br>
+</br>
+<hr>
+</br>
+</br>
+
+
+</br>
+</br>
+</br>
+</br>
+
+
+
+<div class="card card-5"> <blockquote> <ol> Self-regulation – negotiable.
+<ul> -	What environmental factors encourage gambling?</ul>
+<ul> -	socioeconomic and sociocultural enabling.</ul>
+</ol>
+</blockquote></div>
+</br>
+</br>
+<hr>
+</br>
+</br>
+<h3> The enviromental factors </h3>
+</br>
+
+  <div class="card5 card-5"> <p></br>The ideal environmental for the average gambler consists of three main factors (Victorian Responsible Gambling Foundation, 2015).
+<ul>Proximity/ Availability </ul>
+<ul>Sociability </ul>
+<ul>Privacy</ul>
+<ul>Layout</ul>
+</br>
+ </p> </div>
+</br>
+</br>
+</br>
+
+<img id="float" src="img/prox.png" alt="This is an image." style="width:50%;margin-right:30px;height:800px;"/>
+
+<h4>	Proximity/ Availability </h4>
+<p>" I can think about 4 places, 5 mins form here, where I could play." - GEORGIA </p>
+<p>Proximity refers to gambling at a location close to home. Proximity was the second most mentioned
+  reason why individuals increasingly gambled. (Victorian Responsible Gambling Foundation, 2015).
+  Individuals preferred venues that were “open long hours and located close to home, work or regular routes,
+  i.e., geo-temporal accessibility” (Thomas et al., 2011). An influence for gamblers as it becomes embedded in
+  their routine. This was reiterated in user journey mapping, as individuals prefers to go to their “local”,
+  likewise, interrupted regular routines and routes (Anon) in order to gamble.  </p>
+
+
+</br>
+</br>
+  <p>The social facilitation effect (Ministry of Health, 2014) occurs – if a user sees gambling, they are
+    more likely to gamble. The social facilitation effect embeds itself due to increased accessibility.
+    It was suggested through interviews that accessibility was enabling gambling: “more availability more
+    opportunity to do it” - Georgia. Individuals stated, that they could go to the pub for a drink, but end
+    up gambling instead, reiterating the social facilitation effect (Clarissa). This was further explored within
+     user journey mapping, problematic gamblers were able to enter in and out of the pokie room, throughout their
+     time at the pub. </p>
+</br>
+</br>
+
+       <img id="float-right" src="img/buy.png" alt="This is an image." style="width:50%;margin-left:30px;padding-top:40px;"/>
+
+
+<p>Individuals at the moment are able to buy gambling machines online as shown in this image ("Pokie Wins", 2019), this activity
+   is deemed illegal by the Gaming Machines Act 2001, but makes a strong comment about
+   accessibility, and problematic gamblers, liking the fact it is everywhere. “It will make
+   it unenjoyable (reducing accessibility), so I like that its everywhere.” Riana.  Individuals
+   enjoyed accessibility, and stated it was a” lot easier” (Anon) to gamble because of such.
+   Through journey mapping it was found that casual gamblers preferred going to local pubs, as the
+   city was “incontinent”, though, disliked entering the pokies. </p>
+
+
+
+</br>
+</br>
+</br>
+</br>
+<h4> Sociability </h4>
+
+</br>
+<div class="card5 card-5"> <blockquote>“Because they see people winning it, they hear people winning it. And there like – oh it seems possible. Like it seems pretty easy like oh I can do that. " - Riana
+</div> </blockquote>
+</br>
+<p>Gambling has the ability to encourage,
+  it has the ability to deter, and it has the ability to self-regulate.  </p>
+</br>
+<img id="float" src="img/social.png" alt="This is an image." style="width:40%;margin-right:50px;padding-top:30px;"/>
+
+
+<p> “Gamblers attach strong importance to whom they gamble with”, within the survey conducted
+  by the Victorian Responsible Gamming Foundation - 36% of individuals mentioned so sociability
+   to some extent. (Victorian Responsible Gambling Foundation,2015). Sociability has the ability
+   to encourage, deter and self-regulate problem gamblers.
+</p>
+
+<p>The increased number of people, create more encouragement as the “broadcasting of wins and the presence
+  of others unconsciously effects the players” ("Impact of Environment on Pokies Behaviour", n.d.)
+  This was further emphasised through interviews, and contextual observations. Problematic gamblers believed
+  that they craved it more, when they watched someone else win “That could have been me” Riana. This concept
+  is effected by the social facilitation effect (Ministry of Health, 2014), if people are within the gambling
+  environment, and see people win, they are more likely to believe they would win, suggesting why Riana, further
+  stated “Like it seems pretty easy like oh I can do that. "- Riana. Contextual observations suggested that once
+  there was a broadcast of a win, individuals turned and watched, and continued playing their game. Venue owner
+  Jackie made a comment on this “whenever someone gets a feature, everyone’s heads swivel”. Some individuals liked
+  to “discuss winning”, leading to peer pressure to bet higher and for longer.  (Ministry of Health, 2014). This was
+  evident within contextual observations, there was increased peer encouragement within groups. And interviews: “you
+   have some stupid person saying” put another $50 in and you might win it back” – Riana. </p>
+
+
+   <img id="float" src="img/watch.png" alt="This is an image." style="width:40%;margin-right:20px;padding-top:30px;"/>
+</br>
+</br>
+   <p>With this in mind- if a problematic player is being watched by a stranger, they are less likely to spend more money.
+      Increased amounts of onlookers (people who watch but don’t play) decrease the amount of money individuals put in, as they
+       “want to appear that they have more money”. ("Impact of Environment on Pokies Behaviour", n.d.  Individuals betted smaller
+        “in the presence of others”. ("Impact of Environment on Pokies Behaviour", n.d.).  </p>
+
+</br>
+</br>
+</br>
+
+<img id="float-right" src="img/dri.png" alt="This is an image." style="width:40%;margin-left:50px;padding-top:50px;"/>
+<p>Individuals mentioned within interviews that it only becomes a problem when it isn’t social.
+   It had been made clear from observers that problematic individuals were antisocial -
+   “Antisocial people because of an antisocial environment” – Jordan. Sociability was used
+   to self-regulate and deter problem gambling. Individuals stated that their friends would
+    be able to stop them, as when they are alone, they will continue to play without
+    restriction (Riana). This was likewise evident within journey mapping, all individuals
+    who problematically tendencies, ensured there was a social element involved. This was
+    further explored within observations – not many people left while I was conducting observations,
+     but the majority who did, were in pairs or groups.  </p>
+</br>
+
+
+<div class="card5 card-5"> <blockquote>“I think it’s made to be isolated, but you can make it social and when you make it social it won’t be as problematic.,"- Riana
+</div> </blockquote>
+
+</br>
+</br>
+</br>
+
+<h4> Privacy </h4>
+
+</br>
+<div class="card5 card-5"> <blockquote>“Because they see people winning it, they hear people winning it. And there like – oh it seems possible. Like it seems pretty easy like oh I can do that. " - Riana
+</div> </blockquote>
+</br>
+<img id="float-right" src="img/door.png" alt="This is an image." style="width:40%;margin-left:50px;padding-top:30px;"/>
+
+            <p>Privacy is a large factor that is said to contribute to gambling addictions. Gamblers rather rooms that are sealed off from the public (Thomas et al., 2011). This is due to phycological factors – they are worried about the scrutiny.  Privacy creates an “attraction of an accessible retreat was restricted to problem gamblers.” (Thomas et al., 2011).  Gambler are motivated by the concept of escaping. And are likely to be attracted to venues that afford that feeling (Thomas et al., 2011).
+
+</br>Privacy was a factor discussed least in interviews. It was not mentioned in journey mapping, and no data suggested that individuals preferred private areas from contextual observation. Thou, the factor of privacy itself isn’t the problem – its the concept of escaping and stress relief. As it was the core reason problem gamblers gambled, thus are attracted to areas that can provide them the escape. " I was using it as a way to release my stress, " ANON
+</p>
+
+
+</br>
+</br>
+</br>
+<h4> layout </h4>
+</br>
+<img id="float" src="img/layout.png" alt="This is an image." style="width:40%;margin-right:50px;padding-top:30px;"/>
+
+
+<p> Layout, refers to the structure in which EGM’s are placed. Gambling rooms are designed to be a “setting of leisure and amusement”. Research found that “high EGM saturation coincided with social stress and disadvantage. This poses a risk of higher and more severe levels of gambling related harm.”  (Dixon, Trigg, & Griffiths, 2007).
+
+Layout also refers to the factors of the venue design that lead to increased gambling, a key facet to this is lighting and sound. Faster and more frequent betting has been connected to the use of up-tempo background music (Dixon, Trigg, & Griffiths, 2007). Light create “an exciting environment to encourage continued gambling even if you are losing” ("How do pokies work?", n.d.). Most gambling venues are structured by reducing natural light, but this leads to a “separation of the occupant from temporal and spatial markers space and time are defined by the game itself” (Finlay, n.d.). This lack of light, was discussed previously, but reiterated a failure to “focus on the needs of the people that use and inhabit the buildings” (Finlay, n.d.), and for venues to provide alternative methods of time restoration such as clocks. A study conducted by the Department of Consumer Studies also found that the intent to gambling irresponsibly was heightened by chunking, symmetrical layouts reduced such intentions. (Finlay, n.d.).
+
+</p>
+
+<p>All individuals interviewed, made comments about lights and time. Specifically – “flashy lights” – Tim, and the lack of clocks “I don’t think I’ve ever seen a clock in the pokies” – Tim.  Attendants believed “lights are going off to distract you” – Jordan. Luka, described the lack of readability of the clock within his venue, suggesting people were very unlikely to be able to tell the time. Likewise, all attendants felt “gross” about the room, and most individuals remained shocked, into why people would want to be in there. Upholding the theme of restoration, and the lack of, within current gambling environments. </p>
+
+</br>
+   <p>When discussing with Jackie, a venue owner, she stated there is not standard set by the law for the layout of a room, but the industry regulates itself, by outsourcing the design. She stated it comes down to “phycology”, and “reflecting casinos”. These companies (Capital design and DWS) were contacted to make further comments, but did not respond, nor have enough information upon their websites, into what methods are used when designing the layout. </p>
+
+</br>
+</br>
+</br>
+</br>
+</br>
+</br>
+<p>Individuals mentioned within interviews that it only becomes a problem when it isn’t social.
+   It had been made clear from observers that problematic individuals were antisocial -
+   “Antisocial people because of an antisocial environment” – Jordan. Sociability was used
+   to self-regulate and deter problem gambling. Individuals stated that their friends would
+    be able to stop them, as when they are alone, they will continue to play without
+    restriction (Riana). This was likewise evident within journey mapping, all individuals
+    who problematically tendencies, ensured there was a social element involved. This was
+    further explored within observations – not many people left while I was conducting observations,
+     but the majority who did, were in pairs or groups.  </p>
+</br>
+</br>
+</br>
+</br>
+</br>
+<h2> Socioeconomic </h2>
+<h4> Socioeconomic level of the individual: </h4>
+
+</br>
+<div class="card5 card-5">
+  </br>
+<p>"I think people are more depraved, have less to loose,” - Luka</p>
+</br>
+</div>
+</br>
+<img id="float" src="img/cash.png" alt="This is an image." style="width:50%;margin-right:30px;padding-top:35px;"/>
+
+<p>Income was used as a self-regulation method, and an identification method. The current definition of problematic gambling is
+  individuals who are spending more than they can afford, and unable to control spending.
+  Individuals who were interviewed, believed they were addicted, as they gambled almost every
+  day, but not problematic as they can afford to be addicted (Riana) Individuals stated they would
+  over draw their account, but due them having a job – it wasn’t a problem (Riana).
+ </p>
+
+<p>Individuals used income as a regulation method, but only after the fact.
+"ill chuck a $50 like its nothing. Then when I
+loose it – im like omg its something. " Riana. Riana stated she would remain away
+from the pokies, until she has regained the money she had lost, but did not stick to
+limits when she gambled. Other gamblers made a choice between gambling or lively resources.
+ “if I put my money into the pokies, like that was my food for the week.” (Tim). From the
+ interviews it can be suggested, that identification and regulation is based off income, rather
+  than addiction. In other words: the problem isn’t how often, rather, how much. </p>
+
+
+   <p>
+      Due to this definition, being subjective and on a spectrum of a socioeconomic scale, suggesting
+      why governments are reluctant to intervene. "When can when is someone sufficiently resourced
+      enough to be able to gamble? No regulation is actually going to specify that, " – Nicola, as if
+      regulation did – it would be discrimination.
+</p>
+
+<p>   Throughout the interview process and increase theme of apathy arose within attendants in regard to socioeconomic individuals being the most effected. Most individuals stated it was their fault, as they are adults (Jackie). Likewise, that low socioeconomic individuals are gross (Luka). Individuals believed that there should be regulation stopping individuals who are low socioeconomic from gambling, “people on the doll, shouldn’t be allowed to play" TIM</p>
+
+</br>
+</br>
+<h4> Socioeconomic level within the industry: </h4>
+<img id="float-right" src="img/job.png" alt="This is an image." style="width:40%;margin-left:50px;padding-top:30px;height:1360px;"/>
+</br>
+
+<p>70% of gambling machines are in low socioeconomic areas (Peatling, 2019),
+“Numerous Australian studies have found that gaming machines have their greatest appeal to people from lower-middle socio-economic backgrounds” (Hing, 2006). Low socioeconomic areas reflected a “severity of harms that could escalate to crisis levels very quickly”  as they were “already under considerable financial and social stress”. More machines were in the low socioeconomic area, increasing the disadvantage due “a lack of alternative social spaces”  (Australian Government, 2019).  When asking why socioeconomic areas are affected the most – interviewees stated it was due to low education, and the fact that individuals believed that their luck could make them profitable (Jackie)
+ </p>
+
+
+<p>To further investigate the socioeconomic impact of gambling, an archival study was done. The research found that not only were 70% of EGM’s are within low socioeconomic areas, but 80% of the top earning EGMs were in low socioeconomic areas, where these machines were earning 62x the average EGM revenue, in comparison to mid socioeconomic areas. Fairfield in particular, is number 4 on NSW most disadvantaged suburb, but has more pubs in the top 50 highest earning and had the highest earning profit from gambling.  Therefore, it can be included, that gambling is currently profiting more, of the poor. Creating an ethical issue. As the current definition of the problem is people who spend more than they afford – there is more problematic gamblers in these areas, and yet these areas have more condensed machines and more revenue.
+<p>
+</br>
+
+<div class="card5 card-5">
+</br>
+  <h4>Case study – Western Australia:</h4>
+
+<p>From the comment made by Kate De costa ” WA has no poker machines in pubs or hotels”,
+  further investigation was made into such statement. WA has banned all pokies machines,
+  expect only being located at one venue: Burswood Casino. By doing so, “WA has the lowest
+   rate of problem gambling in the nation” (Gallop, 2011) But why Western Australia?  WA
+   is one of the lowest socioeconomic states ("2071.0 - Census of Population and Housing:
+   Reflecting Australia.", 2016), a large incentive to stop the pokies came from protecting
+   “low-income and disadvantaged families” (Costello, 2017). In regards to this action, many
+    supported it by stating having pokies in pubs "-open up the floodgates to destruction
+    in your community” (Allan-Petale, 2017)  </p>
+</br>
+</div>
+</br>
+</br>
+</br>
+</br>
+</br>
+</br>
+<div class="card5 card-5">
+</br>
+<h4>Kate De Costa – Incentives in low socioeconomic areas</h4>
+
+<p>Further socioeconomic contrasts embed itself within incentives, specifically, royalty programs.
+  Kate de costa (NSW campaigner for gambling law reform), suggested to ring up several venues and
+  investigate whether or not they had loyalty programs, this was done by investigating 5) low
+  socioeconomic venues (Eastwood, Liverpool, Fairfeild, Blacktown) and 3 high socioeconomic venues
+  (Newtown, townhall, cbd). All 5 low socioeconomic area venues had loyalty problems, the 3 high
+   socio-economic area venues had no information about loyalty programs or advertisement of gambling
+   anywhere on their websites. This suggested that venues within the lowest socioeconomic areas are
+   earning the most, but are incentivising the most. </p>
+</br>
+</div>
+
+</br>
+</br>
+
+</br>
+<hr>
+</br>
+</br>
+</br>
+</br>
+</br>
+</br>
+
+
+<h2> sociocultural </h2>
+
+
+</br>
+
+<h4>Pub culture Smoking and alcohol </h4>
+</br>
+<img id="float" src="img/ciggy.png" alt="This is an image." style="width:40%;margin-right:50px;padding-top:30px;"/>
+
+
+<p> Throughout the interview process a common insight of how smoking and alcohol interplays with
+  gambling was formed. User journey mapping indicated that all individuals were indirectly forced
+  to play due to a lack of alternative smoking areas, and the clubs no play not stay policy – an
+  incentive that was discussed previously. Individuals also stated that alcohol was a major factor
+   that contributed, to going into the pub, and subsequently gambling. Attendants believed it was
+   uncommon to see people sitting in the pub to just drink. Problem gamblers likewise reiterated
+   this statement – by saying “id stay for a drink and chat, but the walk straight into the pokies.
+   ” (Riana). Journey mapping also suggested this, problem gamblers would intertwine gambling with
+   alcohol and smoking – specifically come in and out of the room for a drink. When discussing this,
+    Jackie made a critical comment: “I just don’t know if you could change one without changing all
+    of them. Because it’s a cultural thing”
+</p>
+
+<p>The Australian pub culture of drinking and smoking has indirectly lead to increased gambling
+   due to proximity and culture. Smoking is associated with increased gambling severity (Department
+   of Psychiatry, 2002), as 62% of gamblers smoked (ASH Australia, 2009) – through primary research
+   it is clear that venues incentivise smokers to play, through reduced public smoking areas and the
+   play or stay policy. Likewise making the EGM rooms – smoke accessible – it ensured gamblers don’t
+   talk smoke breaks – removing restoration, by keeping them within the room.  </p>
+
+
+</br>
+</br>
+</br>
+
+
+
+
+<h4> Families </h4>
+   <img id="float-right" src="img/fam.png" alt="This is an image." style="width:40%;margin-left:20px;padding-top:30px;"/>
+</br>
+</br>
+   <p>Pub culture simply refers to the culture within pubs. Throughout the years things have been seen as socially acceptable – one being gambling.
+     “The idea that Australians love to gamble is so firmly established that we rarely pause to question it.”.  Gambling is a part of Australian
+     culture – media is calling for the next generation to push for change and create “new generation pokies”. (Nicoll, 2011). Increased
+     availability and accessibility encourage gambler – subsequently allowing it to “become an accepted part of everyday life for families
+     and communities” . (Thomas et al., 2018). For example, the Melbourne Cup, where a whole nation stops what they are doing to watch a single horse race.    </p>
+
+<p>A theme of community arose when discussing, how did gamblers end up gambling.
+   All problem gamblers mentioned their family. For example, Riana: “mum introduced me
+   to gambling at such a young age, that why now I’m like, always wanting to play it.”.
+   This cultural embedding of community normalisation of gambling is the core reason why
+    individuals stated “You Can’t really solve the problem”. Specifically, because “we
+    have been able to gamble for thousands of years” – Nicola.   </p>
+</br>
+</br>
+</br>
+
+<h4> Social Media </h4>
+
+<p>The normalisation of gambling amid social media, is unveiling through ‘memes’.
+  An increased amount of sharing EGM related humour, presents a new finding into
+  how addictions with social aspects, can be increasingly harmful through normalisation
+   (Thomas et al., 2018).As gambling is promoted as fun, normalisation makes it increasingly difficult to recognise
+     the harms associated with the addiction, likewise when is it identifiability causal or problematic. <p>
+
+     <img src="img/meme.png" alt="This is an image." style="width:60%;margin-left:120px;padding-top:30px;"/>
+
+<p>
+   In the context of this image ("Pokie Wins", 2019): using humour to address a harm only occurs in gambling addictions,
+    as a ‘fun’ activity can have a ‘fun response’. In comparison to other addictions, if a post
+    like this was made, it would have no comedic value. Problem gambler Riana, likewise stated a
+    similar concept “like here its so normal to go an chuck half your payslip in." – Riana. This
+    concept is not normal, and if it were to be compared to any other addiction, this would be seen
+    as a problem, but due to the boarder environment conditioning communities to believe responsible
+     gambling is fun, and only a problem when you can’t afford it, there becomes a grey area of what
+      is a risk, and what is fun?</p>
+</br>
+</br>
+</br>
+<h4> Pub culture and arcades  </h4>
+</br>
+<div class="card5 card-5">
+  </br>
+<p>"The guys that would be playing pool or space invaders or just hanging out - were all gambling. " - David</p>
+</br>
+</div>
+
+<img id="float-right" src="img/arcade1.png" alt="This is an image." style="width:40%;margin-left:50px;padding-top:50px;"/>
+</br>
+</br>
+<p>“A lack of alternative leisure options and other services in the local area may be a risk
+  factor for problem gambling, but we have identified no studies which have examined this
+  issue.”. (Responsible gambling, 2015). Through contextual observations, a patterned emerged
+  of increased group activity in gambling rooms on Friday nights. Indicating the use of EGM’s
+   as a social option for communities.  All individuals who gambled, both casual and problematic,
+   stated they go to the pub to hang out, or to have fun, whether or not that is in the pokies.  </p>
+</br>
+</br>
+<img id="float" src="img/arcade2.png" alt="This is an image." style="width:40%;margin-right:50px;padding-top:70px;"/>
+</br>
+</br>
+<p>Pokies and arcades, and the comparison between which, was mentioned within interviews: Individuals stated that they liked arcades
+   when they were younger – suggesting that “"you can see is flashing lights, and I was like omg I’m so excited. Yeah
+   id say its like an adult arcade. " Riana </br> </br>
+
+This was further explored by discussing the evolution of pub culture with David. He stated, before pokies there were arcade games within pubs, and pool tables. He doesn’t believe that pubs would survive without a source of entertainment. As individuals don’t go to pubs to drink anymore, as they realised it would be cheaper to do that at home. Jordan, a gambling attendant, blamed problematic gambling, on the evolution of pub culture – specifically the lack of live music. Though, does not believe it would be feasible to separate pokies from pubs, due to venues relying so heavy on it.
+ </p>
+</br>
+
+<iframe width="660" height="315" src="https://www.youtube.com/embed/fL9gi6_TEu0?start=1" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+<p>This video shows, individuals playing 2 up, an olden style pub game, within the pokies room itself. Reiterating the pokie rooms are like arcades, not only because of the layout and environment aesthetic, but the fact that they replaced arcade games, with EGM’s, and provide little to no other source
+  of pub entertainment. Individuals go into the room, as it has been designed to be fun – to have more fun, even without the need to play the EGM’s.  </p>
+
+
+   <div class="card5 card-5">
+     </br>
+   <p>Thus concluding, that self-restoration is imperative, though,
+      culture is highly engrained into the attituded of our demographic,
+      that it seems impossible to alter years of conditioning. Though if the
+      identification of problematic gambling is on the scale of socioeconomic –
+       it reiterates self-regulation – but allowed for a specific direction of
+       what to regulate: income.  We can’t regulate how or what people spend
+       their money on, but, tools can be provided to help them help themselves. </p>
+   </br>
+   </div>
+    </br>
+     </br>
+     </br>
+      </br>
+       </br>
+        </br>
+      </br>
+      <hr>
+       </br>
+        </br>
+         </br>
+
+            <h2 id="part3-2">Personas and Storyboards</h2>
+
+            <h4> Kate: Casual Gambler </h4>
+            </br>
+            <figure class="image-container">
+               <!-- Link your own images from the img folder or somewhere online -->
+               <img src="img/kate.png"
+                  alt="This is an image." />
+                   <img src="img/skate.png"
+
+            </figure>
+          </br>
+            </br>
+          </br>
+            </br>
+            <h4> Sam: Problematic Gambler </h4>
+            </br>
+            <figure class="image-container">
+               <!-- Link your own images from the img folder or somewhere online -->
+               <img src="img/same.png"
+                  alt="This is an image." />
+                  <img src="img/ssam.png"
+
+            </figure>
+              </br>
+                </br>
+              </br>
+                </br>
+            <h4> Jack: EGM Attendant </h4>
+            </br>
+            <figure class="image-container">
+               <!-- Link your own images from the img folder or somewhere online -->
+               <img src="img/jack.png"
+                  alt="This is an image." />
+                  <img src="img/sjack.png"
+
+            </figure>
+              </br>
+                </br>
+              </br>
+                </br>
+            <h4> Mia: EGM Attendant </h4>
+            </br>
+            <figure class="image-container">
+               <!-- Link your own images from the img folder or somewhere online -->
+               <img src="img/mia.png"
+                  alt="This is an image." />
+<img src="img/smia.png"
+            </figure>
+              </br>
+                </br>
+              </br>
+                </br>
+
+            <h4> Alex: Venue Owner </h4>
+            </br>
+            <figure class="image-container">
+               <!-- Link your own images from the img folder or somewhere online -->
+              <img src="img/alex.png"
+                  alt="This is an image." />
+<img src="img/salex.png"
+            </figure>
+  </br>
+    </br>
+
+
+
+
+
+
+
+<br>
+</br>
+</br>
+</br>
+</br>
+<hr>
+</br>
+</br>
+</br>
+</br>
+
+  <h1 id="part4.1">Reframing</h1>
+
+
+  <div id="ed">
+
+
+</br>
+</br>
+</br>
+   <p>   individuals cannot be offered counselling by venue operators, nor can venue staff ever suggest gambling to a gambler. Counselling is highly
+     effective, yet a small proportion of the problem demographic gain support – as alike most addictions,
+      an individual is reluctant to admit problematic behaviour. To counteract this, the campaign of
+      “think about the odds” is aimed to act as a restoration method, though, problem gamblers understand chance
+      the problem is – they believe they have luck. Restoration methods are
+       effective, as it allows the individuals to rationally wake up</p>
+    </div>
+
+
+            <h4> Archaeology of the problem situation.  </h4>
+
+             <p>
+                 This identification of the problem is subjective, as it can only be determined
+                 there is a problem by the individual themselves. Due to there being no linear cause
+                  and effect of problematic gambling, governments are not inclined to act upon an
+                  issue without a clear definition. Likewise, discussed within interviews, governments
+                  avoid regulating social issues, as Australia is not a nanny state. Therefore, all current
+                  solutions rely upon self-identification, and self-regulation. Individuals have to self-elect
+                  to be on self-exclusion registers within venues,
+                    </p>
+
+
+
+
+<p> The most effective way of restoration is through the passage of time,
+   which is goverment regulated. Leading
+   to nonnegotiable areas where solutions cannot be made. Solutions that include changing the layout,
+   removing incentives, and the reduction of ‘special treatment’, are problems that progressively enable addictions,
+   though, due to NSW governments relying of industry regulation to maintain business competition, if these problems were
+   to be solved – all venues would have to follow suit, or it gives a decreased competitive advantage for the selected venue
+   – subsequently minimising their revenue, and indirectly contributing to business failure. Self-regulation methods – through the use of self-restoration must be the focus of solutions. </p>
+
+   <img src="img/clocks.png" alt="This is an image." style="width:100%;margin-right:50px;padding-top:70px;"/>
+
+
+<h4> Establishing the core paradox.  </h4>
+
+ <p> The establishment of the core paradox originated through the acceptance of the fact – venues
+   incentivise gambling. The severe paradox arose with the concept of regulation, and self-identification:</p>
+
+
+   <div id="polina2"> <blockquote>
+
+     <ol>Because the government can’t solve social problems without infringing on the civil liberty of all gamblers they have not intervened with regulation.</ol>
+     <ol>Because the governments lack of intervention, likewise – the conflict of economic interest – it has given no enforcement power to venues to regulate the gambling environment</ol>
+<ol>Because the gambling environment is not regulated – individuals are left to self-identify and intervene the problem for themselves.  </ol>
+
+    </blockquote></div>
+
+
+
+
+
+<p>Normalisation and fun – can be paraphrased into this paradox: </p>
+
+
+
+
+<div id="polina2"> <blockquote>
+
+  <ol>Because the gambling environment is seen as fun – risk increases</ol>
+  <ol> Because the normalisation of gambling – reduces its perceivable risk.</ol>
+ </blockquote></div>
+
+
+</br>
+</br>
+</br>
+<h4> The context </h4>
+ <img id="float-right" src="img/uber.png" alt="This is an image." style="width:20%;margin-left:30px;"/>
+
+           <p>Key: The problem gambler. Problem gambling is said to be when an individual is
+             spending more money than what they can afford. Individuals with problem gambling
+             habits have misguided notions of control, but more specifically luck. The do not
+             believe they have a problem before it too late, intervention is key. </p>
+       </br>
+
+
+ </br>
+ </br>
+
+
+       <img id="float" src="img/pub.png" alt="This is an image." style="width:20%;margin-right:30px;padding-top:20px;"/>
+
+ <p> Direct: the venue. The venue is under regulation from the government, but those laws are
+   based around keeping all venues within the same competitive field. Venues are meant to enforce a
+   ‘responsible gambling’ environment, but due to no guidelines been given, this cant occur. Leading to
+    industry regulation, in order for venues to differentiate themselves from their competitors, they
+    provide incentivise to gamble, as gambling is usually venues highest source of income. Leading to a
+    conflict of intrust between – enabling problem gambling, whilst also deterring it. </p>
+</br>
+</br>
+    <img id="float-right" src="img/stake.png" alt="This is an image." style="width:20%;margin-left:30px;"/>
+
+              <p>Indirect: the government. The government’s role is to regulate the market, only
+                intervening with social problems if there is an ethical issue, or a specific
+                disadvantaged demographic is more effected - which has arisen within the course
+                of this report – within the law socioeconomic areas. Governments are reluctant to
+                implement law in business environments due to civil liberties and Australia not
+                being a nanny state.  </p>
+          </br>
+
+
+    </br>
+    </br>
+
+</br>
+</br>
+
+
+    <h4> The feild </h4>
+
+     <p> Australia pubs have embedded pub culture that relies upon gambling and drinking.
+       Though, with this new day and age – pubs need to “offer something more”. Alcohol sales
+       are reducing due to individuals recognising that it is cheaper to drink at home.
+       Venues can’t sustain live music as it costs too much to run. The over arching concept
+       around this, determines unethical behaviour conducted by venues to earn enough revenue to
+       float. </p>
+
+
+       <div id="polina2"> <blockquote>
+
+         <ol>Venue owners incentivise gambling to differentiate themselves within the market</ol>
+         <ol>Because revenues aren’t getting enough money from alcohol, and EGM’s are their highest source of profit.</ol>
+    <ol> Because – pub culture has developed as such, and no regulation is prohibiting them from doing do. </ol>
+
+        </blockquote></div>
+
+
+
+
+
+      <p>  Through these findings within the field – a second question arises why is there no regulation for this field?</p>
+
+      <div id="polina2"> <blockquote>
+
+        <ol>Because they are all adults and venues aren’t intentionally forcing their hand.</ol>
+        <ol>Because only the individual themselves can determine when they have the problem – not the venues.</ol>
+
+
+       </blockquote></div>
+
+
+
+       <p> This conflict of interest in regard to venues needing revenue, but also conducting gambling, and providing no harm to individuals
+     who gamble, creates a predicament. It highlights a need for identifcation outside of the enviroment itself, creating a new stakeholder of 'families'. Though, through research it was found,
+     that an indivudals family context may normalise the problem, even if they did want to help,
+     currently families arent allowed to speak on the behalf of the problem gambler and self exclude them from gambling in a venue, a situation venue owner Jackie and goverment employee Nicola, were strongly against.
+     Governments lack of regulation is due to an increased need to protect the civil liberties of
+     individuals who aren’t problematic gamblers. Therefore, the field itself it both open to a regulatory response, but limited
+     for a design response. </p>
+
+</br>
+</br>
+
+<h4> Themes </h4>
+<p>
+  Due to the context of the environment itself being governmentally regulated, and industry regulated, major themes that will be discussed are extracted from self-regulation. </p>
+<div class="card card-5">
+  <p>Though one theme in particular cannot be avoided – deference, or the lack of. Individuals discussed that laws exist –
+    the don’t ignore the problem, but those regulations don’t defer, nor are enough to counteract problem gambling. </p>
+</div>
+
+<div class="card card-5">
+  <p> Identification is a clear theme as there is no clear definition of the problem, individuals interviewed has different believes of when the problem exists.
+    There is no clear physical identification method – attendants spoke about not being able to see if they have a problem, without understanding context,
+    therefore identification must be done by the individual themselves. </p>
+</div>
+
+<div class="card card-5">
+  <p> Another theme is proximity and access – most individuals stated the evolution of pub culture, and the increased access and proximity to
+    machines is unintentionally leading to problem gambling. Problem gamblers stated, that due to proximity gambling would become a part of
+    their routine e.g anon: on his way home from work. </p>
+</div>
+
+<div class="card card-5">
+  <p> The theme of the environment: The environment itself is seen as fun, individuals believe gambling is fun, likewise
+    the government believe responsible gambling environment must be fun. This leads to normalisation of the issue, therefore reduced severity.
+    The theme of the environment leads to a lack of restoration – Most individuals stated that the environment itself is designed to keep
+     people in, a gambling attendants job is to keep people comfortable – therefore, the environment itself reduces restoration by keep problem
+     gamblers focused on the game itself, rather than the world around them.  </p>
+</div>
+
+<div class="card card-5">
+  <p> Culture was a theme that developed when understanding the environment itself,
+     all individuals interviewed believed that gambling is normalised, whether
+     or not it’s due to increased access or the evolution of pub culture. <p>
+</div>
+
+<div class="card card-5">
+  <p> Education, individuals brought education up, when discussing deterrents, and
+    the discrepancy between regulations on other addictions compared to gambling. The
+    lack of education can lead to peer influence, and reduced understanding of the
+    severity of the problem itself.  </p>
+</div>
+
+<div class="card card-5">
+  <p>Socioeconomic. - An individual’s problematic behaviour occurs was self-regulation
+     isn’t possible, almost all individuals stated- the problem only occurs to people
+     who can’t afford it. Which creates an ethical dilemma, as 70% of EGM’s are in
+     low socioeconomic areas, likewise earning 62x the average. Through interviews
+     it was found - its not the addiction itself – it’s the loss that’s the problem.  </p>
+</div>
+
+<div class="card card-5">
+  <p> Stress is a theme discussed by problematic gamblers. All problematic gamblers
+    who were interviewed discussed that a major reason why they gambled, was not only
+     because they believed they were lucky, but because they were stressed – providing
+     a major theme in which to the solution must implement.  </p>
+</div>
+
+
+</br>
+</br>
+</br>
+</br>
+</br>
+
+
+            <h4> The frames </h4>
+            <p>In order to tackle the paradox of regulation. The fact that governments cannot help,
+               venues cannot help, therefore, individuals who do not know they need help,
+               need to help themselves. The problem needed to be reframed into - what can we solve.</p>
+
+
+<img src="img/frame.png" alt="This is an image." style="width:100%;"/>
+
+</br>
+
+<p>The  identification of the problem, currently is: individuals who spend
+  more money than they should. Identifies 5 of the core themes. Education,
+   socioeconomic, restoration, deterrence and identification.  If we use
+    socioeconomic theme as a starting point – the concept of excessive
+    spending arises, which needs to be identified, educated about and
+eventually deterred through restoration. Leading to the frame:</p>
+
+<div class="card card-5">
+<p>If the problem of excessive spending is looked through the frame of a shopaholic…. </p>
+
+<img src="img/shop.png" alt="This is an image." style="width:100%;"/>
+</div>
+
+<p>In order to tackle the paradox of normalisation leads to deceased
+  severity. The identification of why individuals believe its normalised
+   must be investigated – the environment itself. Leading to themes of
+   culture, environmental enabling and proximity and access, stress.
+    If we look at the environment itself leading to increased normalisation,
+     then the frame could be:</p>
+
+<div class="card card-5">
+<p>If the problem of the environment and culture is looked through the frame of an arcade and video game addiction...</p>
+<img src="img/game.png" alt="This is an image." style="width:100%;"/>
+</div>
+
+
+
+</br>
+</br>
+</br>
+</br>
+</br>
+</br>
+
+
+<h4> Futures </h4>
+
+
+</br>
+</br>
+
+<img id="float" src="img/future.png" alt="This is an image." style="width:45%;padding-bottom:10px;margin-right:60px;"/>
+
+                <p> The shopaholic frame can be a viable and realistic solution, as it creates
+                  similar restoration and deterrence methods as devices such as ‘my quit buddy’
+                  for smoking and could implement budgeting tools found of bank apps.  Providing
+                   less reliance on questioning whether or not they have “chance” or “luck”,
+              they way current deterrents are, and giving them the tools to help themselves.  </p>
+
+
+                  <br>
+
+                  <p>The arcade and game addiction frame is less realistic, as it relies on industries
+                    being willing to alter their environment.  Altering the arcade like environment
+                    is entering the nonnegotiable area of industry regulation. Therefore, the unrealism
+                    derives from the fact, the solution would have to be an interface that alters not
+                    only the gamification of machines, but the arcade like environment. A concept of
+                    anti-gamification. How to combine video game addiction deterrence methods, into a
+                     venue, without effecting to business too much? This could possibly be done,
+                      through an interface, that tracks when your within the environment of the EGM
+                      room, and sends notifications, providing an alternative to that room, such
+                      alternatives must be based around removing stress as that is the core reason,
+                      people decide they want to gamble.  </p>
+
+                    </br>
+                    </br>
+                      <br>
+                        <br>
+                          <br>
+                          <br>
+                            <br>
+                            <br>
+                              <br>
+
+
+                      <h4> Transformation </h4>
+
+
+
+                      <img id="float-right" src="img/CULT.png" alt="This is an image." style="width:35%;margin-left:30px;"/>
+
+
+                                      <p> Looking through the frame of excessive
+                                        spending, the solution could be integrated within the
+                                        short term. As it doesn’t rely on a problem gambler to
+                                        be at any a stage of gambling. Likewise doesn’t rely on
+                                        approval from governments or industries.  </p>
+                      </br>
+                                        <br>
+
+                                        <p>Looking through the frame of the arcade and
+                                          video game addiction, the solution is more long term.
+                                           As approval from venues must be made, likewise, all
+                                            venues would have to be willing to adopt this method.
+                                            Furthermore, game addictions are treated by gradually
+                                            minimising the amount of time spent on the game, this
+                                            has to be done over a period of time. </p>
+                                          </br>
+                                          </br>
+                                          <br>
+                                          <br>
+                                            <br>
+                                            <br>
+                                              <br>
+
+
+                                            <h4> Integration </h4>
+
+                                            </br>
+                                            <p>Integration of the frame of the arcade and video game addiction would be slightly
+                                              less effective then self-regulation, as it needs venues in order to agree to alter
+                                               their layout. As the environment itself is industry regulated – all venues would
+                                               need to do this, in order for it to be effective. Legally it can be integrated
+                                               as it isn’t against civil liberties to reduce the environmental aesthetic,
+                                                or to reduce the fun of an addiction – like video game addiction.  Likewise,
+                                                 easily integratable for the key stakeholder – the user, as not only do they
+                                                 not have to self-identify, nor does their problem have to be mentioned, it acts
+                                                 as a subconscious deterrence for problematic gamblers and casual gamblers – due
+                                                 to the decreased normalisation.   </p>
+
+
+                                                              <br>
+                                                              <img id="float" src="img/inter.png" alt="This is an image." style="width:45%;padding-top:50px;margin-right:30px;"/>
+
+                                                              <p> Integration of the frame of excessive spending would be effective to integrate
+                                                                with venues and governments, as it relies on the individuals to self-identify and
+                                                                inventible help themselves. This integration is effective, as government and
+                                                                venues, as previously stated, cannot intervene with social issues, nor can
+                                                                venues intervene as it would be a conflict of interest. Even though it can be
+                                                                integrated effectively through governments and venues – it is less effective for
+                                                                the individuals themselves. This is due to the individuals needing to be able to be
+                                                                at the stage that they have identified they have a problem and are ready for help.  </p>
+                                              </br>
+
+
+
+
+</br>
+</br>
+</br>
+</br>
+<hr>
+</br>
+</br>
+</br>
+</br>
+
+
+
+
+
+            <h1 id="part4">Reflection</h1>
+            <p>This was one of the hardest assignments I have ever had to do. Due to the workload. Not the minimum requirements or anything set out on the brief – rather due to the complexity of the problem itself – multiple angled has to be explored in depth. Finding the problem initially was easy – secondary research gave direct descriptions, though primary research counteracted such – whether or not it was a problem was challenged and the definition of a problem gambler itself was challenged in the process. </p>
+
+<p>Mind mapping and stakeholder mapping was effective, and I’m glad, as a group we decided to do as such. Though, throughout the process, it was believed that venues were a dead end, to counter act this, added research into the complete environment was made – including cultural and socioeconomic. Areas that aren’t under regulation.  This was the first reframe, it was unintentional, until it was mentioned by my tutor. </p>
+
+<p>Interviews and user journey mapping were by far the most effective methods. Interviews provided a wealth of data, and due to them being constructed to be less formal, individuals spoke with feeling.  Journey mapping allowed for a visual representation of how problem gamblers actually got into the room, and why. Some mapping was better than others, but it created new paths to investigate such as play or stay, notions of luck, and pub culture. Contextual observations were the least due to the restrictions and the time consumption of doing the method itself – likewise the aim of the method was to determine how they enable – but it was answered through interviews. I couldn’t do inquires with actual users as it would be against my RCG, likewise photos couldn’t be taken, all had to be sketched. Observations were a challenge as I didn’t know what was valuable or not, as I work as an attendant, I commonly see behaviour, I was almost immune, therefore, I added methods such as mapping and inquires with attendants, to counteract this. All observations were done at my place of work, as it was between a low socioeconomic and a middle socioeconomic area, likewise, I felt uncomfortable doing them in an uncharged environment, and I got permission from the venue owner to conduct my investigations. Though, due to it being at my place of work, I was constantly watched, and by the 4th observation I stopped, due to fear of losing my job.  Affinity diagramming was rushed, as I had a day to do it, and a lot of data was needing to be put into it, therefore, it was not counted as a method, due to the method only being used to assist in visualising the data, I used statement cards to categories the data previously.  If I were to redo this assignment, I would have replaced observations with online ethnography, as it would have been less time consuming, and less restrictive.
+</p>
+
+<p>I ended up writing too much, a lot of time was spent cutting it down from 24,000 words, to 16,000 words.  I am fully aware that some of the data presented might be tangential, but it was imperative, that if I were to investigate the environment around gambling, all factors must be included. Likewise, I did not want to be too ruthless, as Kate de costa (gambling law reform campaigner), was eager to see the findings – specifically in relation to the law. </p>
+
+<p>It had been established halfway through the assignment that I had been writing a law reform essay, so all three sections have been split up into nonnegotiable, and negotiable areas. It was imperative that id continue to write about the environment, no matter if it was regulated or not, as I needed a broad knowledge into the environment. Reframing the problem was relatively easy, as it had been done halfway through the report, in regards to self-regulation. Added reframes such as shopaholic and video game addiction were detailed, though, video game addiction is the least likely to be put into place as it balances between self-regulation and a nonnegotiable area of industry regulation. </p>
+
+   <p>Overall the environment is very restrictive, which is both a negative and a positive. Negative for problem gamblers, and the design team, but a positive for the industry and the rest of Australians that can gamble but aren’t problematic. I believe it will be very difficult to find a solution that doesn’t negatively impact the venues – if this were a redesign, without the need for a UI element, providing an alternative source of revenue for these venues would be, in my opinion, the best solution. </p>
+</p>
+
+
+
+         <section class="content-container">
+            <div class="center-container">
+               <a id="part5" class="button" href="task1-appendix.html">
+                  <span class="label">Appendix</span>
+                  <svg class="icon-arrow">
+                     <use xlink:href="#arrow"></use>
+                  </svg>
+               </a>
+
+            </div>
+         </section>
+
+         <section class="content-container">
+            <h1 id="part6">References</h1>
+            <ul>
+              <li> All images used in this report are royality free, from Pexels.com and unsplashed.com</br>
+            </br>
+<li> Addiction. Retrieved 4 September 2019, from <a href="https://au.reachout.com/tough-times/addiction">https://au.reachout.com/tough-times/addiction</a> </li>
+</br>
+<li>Addiction Fact Sheet. [Blog]. Retrieved from <a href="https://www.salvationarmy.org.au/need-help/addiction-rehabilitation/addiction-fact-sheet/">https://www.salvationarmy.org.au/need-help/addiction-rehabilitation/addiction-fact-sheet/</a></li>
+</br>
+<li>ALH Group. Retrieved 4 September 2019, from<a href=" https://www.alhgroup.com.au/">https://www.alhgroup.com.au/</a></li>
+</br>
+<li>Allan-Petale, D. (2017). 'Floodgates to destruction': Ex gambling addict urges WA to continue to resist pokies. Retrieved 7 September 2019, from <a href =
+"https://www.watoday.com.au/national/western-australia/floodgates-to-destruction-ex-gambling-addict-urges-wa-to-continue-to-resist-pokies-20170830-gy772y.html"> https://www.watoday.com.au/national/western-australia/floodgates-to-destruction-ex-gambling-addict-urges-wa-to-continue-to-resist-pokies-20170830-gy772y.html</a>
+</li>
+
+</br>
+<li>APS,(2019). Gambling-related harm. Retrieved 30 August 2019, from <a href ="https://www.psychology.org.au/About-Us/What-we-do/advocacy/Advocacy-social-issues/Gambling-related-harm">https://www.psychology.org.au/About-Us/What-we-do/advocacy/Advocacy-social-issues/Gambling-related-harm</a>
+</li>
+</br>
+<li>ASH Australia. (2009). The case for 100% smokefree gambling areas. Retrieved from <a href ="https://www.pc.gov.au/inquiries/completed/gambling-2010/submissions/subdr304.pdf">https://www.pc.gov.au/inquiries/completed/gambling-2010/submissions/subdr304.pdf</a>
+</li>
+</br>
+<li>Augustyn, A. Conditioning | psychology. Retrieved 4 September 2019, from <a href ="https://www.britannica.com/science/conditioning"> https://www.britannica.com/science/conditioning</a></li>
+</br>
+<li>Australian Government. (1999). Australia's Gambling Industries. Aus.: Productivity commission. Retrieved from <a href = "https://www.pc.gov.au/inquiries/completed/gambling">https://www.pc.gov.au/inquiries/completed/gambling</a>
+
+</li>
+</br>
+<li>Australian Institute of Family Studies. (2018). Poker activity in Australia. Melbourne: Australian Institute of Family Studies. Retrieved from <a href =”https://aifs.gov.au/agrc/publications/poker-activity-australia”> https://aifs.gov.au/agrc/publications/poker-activity-australia</a>
+</li>
+</br>
+<li>Australian Institute of Family Studies. (2019). Gambling in Suburban Australia. Melbourne: Australian Institute of Family Studies. Retrieved from <a href = “https://aifs.gov.au/agrc/publications/gambling-suburban-australia”> https://aifs.gov.au/agrc/publications/gambling-suburban-australia</a>
+</li>
+</br>
+<li>Baidawi, A. (2018). Australians Are the World’s Biggest Gambling Losers, and Some Seek Action. Retrieved 30 August 2019, from <a href = “https://www.nytimes.com/2018/04/04/world/australia/australians-gambling-betting-machines.html“> https://www.nytimes.com/2018/04/04/world/australia/australians-gambling-betting-machines.html </a></li>
+</br>
+<li>BLACK, Z. (2012). Booth calls for plain package pokies. Retrieved 4 September 2019, from <a href = "https://www.examiner.com.au/story/85605/booth-calls-for-plain-package-pokies/">https://www.examiner.com.au/story/85605/booth-calls-for-plain-package-pokies/</a></li>
+</br>
+<li> Boyce, J. (2019). The lie of ‘responsible gambling’. Retrieved 4 September 2019, from <a href = "https://www.themonthly.com.au/issue/2019/june/1559397600/james-boyce/lie-responsible-gambling">https://www.themonthly.com.au/issue/2019/june/1559397600/james-boyce/lie-responsible-gambling</a></li>
+</br>
+<li>Census of Population and Housing: Reflecting Australia. (2016). Retrieved 7 September 2019, from <a href =https://www.abs.gov.au/ausstats/abs@.nsf/Lookup/by%20Subject/2071.0~2016~Main%20Features~Socio-Economic%20Advantage%20and%20Disadvantage~123> https://www.abs.gov.au/ausstats/abs@.nsf/Lookup/by%20Subject/2071.0~2016~Main%20Features~Socio-Economic%20Advantage%20and%20Disadvantage~123</a>
+</li>
+</br>
+<li>Census of Population and Housing: Socio-Economic Indexes for Areas (SEIFA) (2011). Retrieved 24 August 2019, from <a href = “https://www.abs.gov.au/ausstats/abs@.nsf/Lookup/by%20Subject/2033.0.55.001~2011~Media%20Release~2011%20Census%20(SEIFA)%20for%20New%20South%20Wales%20(Media%20Release)~4” > https://www.abs.gov.au/ausstats/abs@.nsf/Lookup/by%20Subject/2033.0.55.001~2011~Media%20Release~2011%20Census%20(SEIFA)%20for%20New%20South%20Wales%20(Media%20Release)~4</a>
+</li>
+</br>
+<li>Chatswood RSL. (2017). Annual Report. Sydney. Retrieved from <a href ="https://www.chatswoodrsl.com.au/wp-content/uploads/2017/09/Chatswood-RSL-Annual-Report-2017.pdf?fbclid=IwAR36ggavlv4GuiNlbkpEEchVgVsz-tl9ZXPfBqitY-x8QPYAK85WAN5V68Q">https://www.chatswoodrsl.com.au/wp-content/uploads/2017/09/Chatswood-RSL-Annual-Report-2017.pdf?fbclid=IwAR36ggavlv4GuiNlbkpEEchVgVsz-tl9ZXPfBqitY-x8QPYAK85WAN5V68Q</a> </li>
+
+</br>
+<li>Costello, T. (2017). Why should WA get punished for not having pokies?. Retrieved 7 September 2019, from <a href =“https://thewest.com.au/opinion/why-should-wa-get-punished-for-not-having-pokies-ng-b88557244z”> https://thewest.com.au/opinion/why-should-wa-get-punished-for-not-having-pokies-ng-b88557244z </a>
+</li>
+</br>
+<li>D'ávila, B. Reframing the problem. Retrieved 6 September 2019, from <a href="https://medium.com/nyc-design/reframing-the-problem-200f6c966dfc">https://medium.com/nyc-design/reframing-the-problem-200f6c966dfc</a></li>
+</br>
+<li>Dixon, L., Trigg, R., & Griffiths, M. (2007). An empirical investigation of music and gambling behaviour. International Gambling Studies, 7, 315-326. doi: 10.1080/14459790701601471 </li>
+</br>
+<li>Department of Industry. (2018). Gaming Machine Bi-Annual Report by Local Government Area (LGA) for the Period 1 June 2018 to 30 November 2018. NSW: Liquor and Gaming.
+Department of Industry. (2018). Responsible Conduct of Gambling - course notes. Sydney: Responsible Conduct of Gambling.</li>
+</br>
+<li>Department of Psychiatry. (2002). Cigarette smoking is associated with increased severity of gambling problems in treatment-seeking gamblers.. Connecticut. Retrieved from <a href="https://www.ncbi.nlm.nih.gov/pubmed/12084144"> https://www.ncbi.nlm.nih.gov/pubmed/12084144</a></li>
+</br>
+<li>Druce, A. (2019). Woolies to offload liquor and gaming. Retrieved 4 September 2019, from
+<a href ="https://thenewdaily.com.au/news/national/2019/07/03/woolworths-sell-bws-pokies/"> https://thenewdaily.com.au/news/national/2019/07/03/woolworths-sell-bws-pokies/</a> </li>
+</br>
+<li>Drug education. (2018). Retrieved 4 September 2019, from <a href="https://www.education.vic.gov.au/school/teachers/teachingresources/discipline/physed/Pages/drugeducation.aspx">https://www.education.vic.gov.au/school/teachers/teachingresources/discipline/physed/Pages/drugeducation.aspx</a></li>
+
+
+</br>
+<li>Finlay, K. Assessing the Contribution of Gambling Venue Design Elements to Problem Gambling Behaviour. University of Guelph: Department of Consumer Studies. Retrieved from <a href ="https://www.greo.ca/Modules/EvidenceCentre/files/Finlay%20et%20al(2006)Assessing_the_contribution_of_gambling_venue_design.pdf"> https://www.greo.ca/Modules/EvidenceCentre/files/Finlay%20et%20al(2006)Assessing_the_contribution_of_gambling_venue_design.pdf </a></li>
+</br>
+<li>Gallop, G. (2011). WA - the no-pokies state. Retrieved 7 September 2019, from <a href ="https://www.smh.com.au/politics/federal/wa-the-no-pokies-state-20110926-1kts3.html">https://www.smh.com.au/politics/federal/wa-the-no-pokies-state-20110926-1kts3.html</a>
+</li>
+</br>
+<li>Gibbons, S. (2018). Journey Mapping 101. Retrieved 4 September 2019, from <a href ="https://www.nngroup.com/articles/journey-mapping-101/">https://www.nngroup.com/articles/journey-mapping-101/</a>
+</li>
+</br>
+<li>Hatch, P. (2019). Woolworths to offload poker machines, pubs and bottle shops. Retrieved 4 September 2019, from <a href ="https://www.smh.com.au/business/companies/woolworths-to-offload-poker-machines-pubs-and-bottle-shops-20190703-p523le.html">https://www.smh.com.au/business/companies/woolworths-to-offload-poker-machines-pubs-and-bottle-shops-20190703-p523le.html</a>
+</li>
+</br>
+<li>Hing, N. (2006). A history of machine gambling in the NSW club industry: from community benefit to commercialisation. Southern Cross University. Retrieved from <a href ="https://epubs.scu.edu.au/cgi/viewcontent.cgi?article=1027&context=tourism_pubs">https://epubs.scu.edu.au/cgi/viewcontent.cgi?article=1027&context=tourism_pubs</a>
+</li>
+</br>
+<li>How do pokies work?. [Blog]. Retrieved from <a href ="https://www.gamblinghelponline.org.au/understanding-gambling/what-are-the-odds/how-do-pokies-work">https://www.gamblinghelponline.org.au/understanding-gambling/what-are-the-odds/how-do-pokies-work</a></li>
+</br>
+<li>Impact of Environment on Pokies Behaviour. Retrieved 15 August 2019, from  <a href ="http://onlinepokies4u.com/experts/impact-of-environment-on-pokies-behaviour/">http://onlinepokies4u.com/experts/impact-of-environment-on-pokies-behaviour/</a></li>
+</br>
+<li>Lawson, K. (2016). Poker machines make twice the profit in casinos: new study [Blog]. Retrieved from <a href ="https://www.canberratimes.com.au/story/6052142/poker-machines-make-twice-the-profit-in-casinos-new-study/">https://www.canberratimes.com.au/story/6052142/poker-machines-make-twice-the-profit-in-casinos-new-study/</a></li>
+</li>
+</br>
+<li>Liquor and gaming. (2018). Hotels state rankings by net profit per gaming machine. NSW: Liquor and gaming.</li>
+</br>
+<li>Malley, N. (2019). 'Do whatever you have to': Woolworths staff rewarded for spying on pokie players. Retrieved 4 September 2019, from <a href ="https://www.smh.com.au/business/companies/do-whatever-you-have-to-woolworths-staff-rewarded-for-spying-on-pokie-players-20180227-p4z1zw.html">https://www.smh.com.au/business/companies/do-whatever-you-have-to-woolworths-staff-rewarded-for-spying-on-pokie-players-20180227-p4z1zw.html</a>
+</li>
+</br>
+<li>Marlowe, G. THE POWER OF THE WORD VIP. Retrieved 4 September 2019, from <a href ="http://conciergebyvictoria.com/2016/04/the-power-of-the-word-vip/">http://conciergebyvictoria.com/2016/04/the-power-of-the-word-vip/</a>
+</li>
+</br>
+<li>Ministry of Health. (2014). INVESTIGATION INTO THE EFFECTS OF GAMBLING GAME CHARACTERISTICS, PIDS AND POP-UP TECHNOLOGY ON GAMBLING AND PROBLEM GAMBLING BEHAVIOUR IN NEW ZEALAND. Wellington: Ministry of Health. Retrieved from <a href ="https://niphmhr.aut.ac.nz/__data/assets/pdf_file/0018/7551/PIDs-report-FINAL-7-August-2014.pdf">https://niphmhr.aut.ac.nz/__data/assets/pdf_file/0018/7551/PIDs-report-FINAL-7-August-2014.pdf</a>
+</li>
+</br>
+<li>Mitchell, S. (2019). Woolworths' ALH gaming operations investigated in three states. Retrieved 4 September 2019, from <a href ="https://www.afr.com/companies/retail/woolworths-alh-gaming-operations-investigated-in-three-states-20190214-h1b8yh">https://www.afr.com/companies/retail/woolworths-alh-gaming-operations-investigated-in-three-states-20190214-h1b8yh</a>
+
+</li>
+</br>
+<li>Newall, P. W. S., Walasek, L., Singmann, H., & Ludvig, E. A. (2019). Testing a gambling warning label’s effect on behavior. <a href ="https://doi.org/10.31234/osf.io/dxfkj">https://doi.org/10.31234/osf.io/dxfkj</a>
+</li>
+</br>
+<li>Newsbeat,(2014). The science of alcohol: How booze affects your body. Retrieved 4 September 2019, from <a href ="http://www.bbc.co.uk/newsbeat/article/30350860/the-science-of-alcohol-how-booze-affects-your-body">http://www.bbc.co.uk/newsbeat/article/30350860/the-science-of-alcohol-how-booze-affects-your-body</a>
+</li>
+</br>
+<li>Nicoll, F. (2011). Gambling in Australian culture: more than just a day at the races. Retrieved 7 September 2019, from <a href ="https://theconversation.com/gambling-in-australian-culture-more-than-just-a-day-at-the-races-1706">https://theconversation.com/gambling-in-australian-culture-more-than-just-a-day-at-the-races-1706</a>
+</li>
+</br>
+<li>Peatling, S. (2012). Poor areas 'a deliberate pokie target'. Retrieved 7 September 2019, from <a href ="https://www.smh.com.au/national/nsw/poor-areas-a-deliberate-pokie-target-20120929-26s74.html">https://www.smh.com.au/national/nsw/poor-areas-a-deliberate-pokie-target-20120929-26s74.html</a>
+</li>
+</br>
+</br>
+<li>Pokie Wins. (2019). Retrieved 9 September 2019, from <a href="https://www.facebook.com/PokieWins/">https://www.facebook.com/PokieWins/</a></li>
+</br>
+<li>Productivity commission. (2010). Productivity Commission Inquiry Report. NSW: NSW Goverment. Retrieved from <a href ="https://www.abc.net.au/mediawatch/transcripts/1112_pcir.pdf">https://www.abc.net.au/mediawatch/transcripts/1112_pcir.pdf</a>
+</li>
+</br>
+<li>Playing Pokies hints, tips and tricks. (2019). Retrieved 4 September 2019, from <a href ="https://www.facebook.com/groups/225944451236758/">https://www.facebook.com/groups/225944451236758/</a>
+</li>
+</br>
+<li>Responsible gambling. (2015). RISK FACTORS FOR PROBLEM GAMBLING: ENVIRONMENTAL, GEOGRAPHIC, SOCIAL, CULTURAL, DEMOGRAPHIC, SOCIO-ECONOMIC, FAMILY AND HOUSEHOLD. Victoria: Responsible gambling.
+</li>
+</br>
+<li>Responsible gambling, .. (2018). Responsible gambling awareness week. Retrieved 30 August 2019, from <a href ="https://www.responsiblegambling.nsw.gov.au/__data/assets/pdf_file/0006/178584/Fact-SheetFINAL.pdf">https://www.responsiblegambling.nsw.gov.au/__data/assets/pdf_file/0006/178584/Fact-SheetFINAL.pdf</a>
+</li>
+</br>
+<li>Reynolds, E. (2017). What it’s like to lose your childhood to the pokies. Retrieved 4 September 2019, from <a href ="https://www.news.com.au/lifestyle/real-life/news-life/i-lost-my-childhood-to-pokies-calls-to-reduce-machines-as-australias-gambling-problem-spirals/news-story/89febe5d1250a11f7be427873c30ca31">https://www.news.com.au/lifestyle/real-life/news-life/i-lost-my-childhood-to-pokies-calls-to-reduce-machines-as-australias-gambling-problem-spirals/news-story/89febe5d1250a11f7be427873c30ca31</a>
+</li>
+</br>
+<li>Robinson, M. (2018). Designed to deceive: How gambling distorts reality and hooks your brain [Blog]. Retrieved from <a href ="https://theconversation.com/designed-to-deceive-how-gambling-distorts-reality-and-hooks-your-brain-91052">https://theconversation.com/designed-to-deceive-how-gambling-distorts-reality-and-hooks-your-brain-91052</a>
+</li>
+</br>
+<li>Safi, M. (2014). Gaming machine count puts NSW second in the world [Blog]. Retrieved from <a href ="https://www.theguardian.com/world/2014/mar/24/gaming-machine-count-puts-nsw-second-in-the-world">https://www.theguardian.com/world/2014/mar/24/gaming-machine-count-puts-nsw-second-in-the-world</a>
+
+</li>
+</br>
+<li>Sebag-Montefiore (2017). Why Australia has a serious gambling problem. Retrieved 31 August 2019, from <a href ="https://edition.cnn.com/2017/08/28/health/australia-gambling-addiction-poker-slot-machines/index.html">https://edition.cnn.com/2017/08/28/health/australia-gambling-addiction-poker-slot-machines/index.html</a>
+</li>
+</br>
+<li>Schimelpfening, N. (2019). Can Antidepressants Make You Feel Emotionally Numb?. Retrieved 4 September 2019, from <a href ="https://www.verywellmind.com/can-antidepressants-make-you-feel-emotionally-numb-1067348">https://www.verywellmind.com/can-antidepressants-make-you-feel-emotionally-numb-1067348</a>
+</li>
+
+</br>
+<li>Scott, J., & Heath, M. (2016). Gambling is killing one Australian a day, but it rakes in billions in tax. Sydney Morning Herald. Retrieved from <a href ="https://www.smh.com.au/business/consumer-affairs/gambling-is-killing-one-australian-a-day-but-it-rakes-in-billions-in-tax-20160928-grpypl.html">https://www.smh.com.au/business/consumer-affairs/gambling-is-killing-one-australian-a-day-but-it-rakes-in-billions-in-tax-20160928-grpypl.html</a>
+</li>
+</br>
+<li>Statistics on Gambling in Australia. Retrieved 18 August 2019, from <a href ="http://www.problemgambling.net.au/ausgambling.html">http://www.problemgambling.net.au/ausgambling.html</a></li>
+</br>
+<li>Steketee, M. (2015). Gambling pays off ... for Australian governments. ABC NEWS. Retrieved from <a href ="https://www.abc.net.au/news/2015-07-17/steketee-gambling-pays-off-for-australian-governments/6625170">https://www.abc.net.au/news/2015-07-17/steketee-gambling-pays-off-for-australian-governments/6625170</a>
+</li>
+</br>
+</li>The History of Pokies in Australia. Retrieved 1 September 2019, from <a href ="http://www.onlinepokies.com/history.htm">http://www.onlinepokies.com/history.htm</a></li>
+</br>
+<li>Thomas, Anna, Christina, Bates, Glen, & Moore et al. (2011). Gambling and the multidimensionality of accessibility: more than just proximity to venues. Springer. Retrieved from <a href ="https://researchbank.swinburne.edu.au/items/8ea499c7-ece0-4ef7-9775-5294b6770c69/1/">https://researchbank.swinburne.edu.au/items/8ea499c7-ece0-4ef7-9775-5294b6770c69/1/</a>
+</li>
+</br>
+<li>Thomas, J., Mora, K., & Rive, G. (2010). An Investigation of the Influence of Gambling Venue Characteristics on Gamblers’ Behaviour. Lower Hutt, New Zealand: Opus International Consultants Limited.
+</li>
+</br>
+<li>
+Thomas, S. L. 2014. Parents and adolescents discuss gambling advertising: A qualitative study. Victoria, Australia: Victorian Responsible Gambling Foundation. </a>
+
+</li>
+</br>
+<li>Thomas, S, Pitt, H, Bestman, A, Randle, M, McCarthy, S, Daube, M, 2018, The determinants of gambling normalisation: causes, consequences and public health responses, Victorian Responsible Gambling Foundation, Melbourne
+</li>
+</br>
+<li>Tomitsch, M., Wrigley, C., & Borthwick, M. (2018). Design. Think. Make. Break. Repeat.. Amsterdam: BIS Publishers.
+</li>
+</br>
+<li>Toscano, N. (2019). Woolworths branded nation's 'worst' pokies operator over free drink scandal. Retrieved 4 September 2019, from  <a href ="https://www.canberratimes.com.au/story/6226837/woolworths-branded-nations-worst-pokies-operator-over-free-drink-scandal/">https://www.canberratimes.com.au/story/6226837/woolworths-branded-nations-worst-pokies-operator-over-free-drink-scandal/</a>
+</li>
+</br>
+<li>Tugend, A. (2007). Why Is Asking for Help So Difficult?. Retrieved 4 September 2019, from <a href ="https://www.nytimes.com/2007/07/07/business/07shortcuts.html">https://www.nytimes.com/2007/07/07/business/07shortcuts.html</a>
+</li>
+
+</br>
+<li>Victorian Responsible Gambling Foundation. (2015). GM environments that contribute to excess consumption and harm,. Melbourne: Victorian Responsible Gambling Foundation.
+</li>
+</br>
+<li>What is Responsible Gambling and How It Affects Players and Companies. (2016). Retrieved 4 September 2019, from <a href ="https://everymatrix.com/responsible-gambling/">https://everymatrix.com/responsible-gambling/</a>
+</li>
+</br>
+<li>Youtube. (2017). Dragonlink lightning Link Australia Max bet! [Video]. Retrieved from <a href ="https://www.youtube.com/watch?v=jSxky_xckgA">https://www.youtube.com/watch?v=jSxky_xckgA</a>
+</li>
+</br>
+<li>Youtube. (2019). What is responsible gambling [Video]. Retrieved from <a href ="https://www.youtube.com/watch?v=GeVjJOwqubc">https://www.youtube.com/watch?v=GeVjJOwqubc</a>
+</li>
+</br>
+<li>Young, M. (2017). Three charts on: Australia’s addiction to poker machines [Blog]. Retrieved from <a href ="https://theconversation.com/three-charts-on-australias-addiction-to-poker-machines-78353">https://theconversation.com/three-charts-on-australias-addiction-to-poker-machines-78353</a>
+</li>
+
+
+</ol>
+
+
+</br>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            </ul>
+
+
+
+
+
+      </article>
+   </main>
+
+   <!-- DO NOT modify the following code -->
+   <footer>
+      <a href="#top">
+         <svg class="icon-arrow-up">
+            <use xlink:href="#arrow"></use>
+         </svg>Back to top</a>
+      <div class="logo-container"><img src="img/USydLogo.svg" /></div>
+      <svg style="display: none;">
+         <defs>
+            <symbol id="arrow" viewBox="0 0 35 15">
+               <title>Arrow</title>
+               <path d="M27.172 5L25 2.828 27.828 0 34.9 7.071l-7.07 7.071L25 11.314 27.314 9H0V5h27.172z " />
+            </symbol>
+         </defs>
+      </svg>
+   </footer>
+
+
+   <!-- Required imported js -->
+   <script src="js/scrollmenu.js"></script>
+   <script type="text/javascript">
+      new ScrollMenu('.aside-container a[href*="#"]', {
+         duration: 500,
+         activeOffset: 100,
+      })
+      new ScrollMenu('footer a[href*="#"], .content-container a[href*="#"]', {
+         duration: 500,
+      })
+   </script>
+
+
+</body>
+
+</html>
